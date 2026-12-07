@@ -1,0 +1,32 @@
+AI 32-bit backend authoring checks (host Python 3.13, NumPy 2.3.5, OpenCV 4.13; not target VM):
+AI_MODEL_PASS: original model checksum, real palm inference on blank image, BLAS sanity; NumPy dot; 79.4 ms
+AI_LANDMARK_PASS: 21 image + 21 world points; 26.0 ms
+AI_CORRUPT_FRAME_PASS: no measured input for corrupted image
+AI_PHOTO: 1 hands, total=5, 83.9 ms
+AI_MAILBOX_PASS: all 1024 actual masks, presence, stale input and invalid masks
+LEGACY_BRIDGE_PASS: all 36 count splits, original mailbox schema, stale status rejected
+HOST_ONLY,noise=10,n=600,correct=600,accuracy=1.0000
+CM,1,0,100,0,0,0,0,0
+CM,2,0,0,100,0,0,0,0
+CM,3,0,0,0,100,0,0,0
+CM,4,0,0,0,0,100,0,0
+CM,5,0,0,0,0,0,100,0
+CM,6,0,0,0,0,0,0,100
+FLEXIBLE_MASKS_PASS: all 1024 masks; 847 accepted combinations for totals 1..6
+CORE_ASSERTIONS_PASS (not a Cooja network test)
+PROTOCOL_PASS: parser, malformed packets, ACK correlation, duplicate/stale, 30 gestures / 50 commands
+FINGER_STREAM_PASS: 1024 masks, stable totals, 3+3/4+2/5+1, no repeats, busy and stale input
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.009s
+
+OK
+SCENARIOS_PASS: donor roles, paths, 7/8 motes, no external bridge
+METRICS_FIXTURE_PASS: rejection, lost response, duplicate and denominators
+HOST TESTS PASS (run tools/run_smoke.sh for actual Cooja networking)
+PHOTO_CHECK_PASS: original hands 1 total 5
+PHOTO_CHECK_PASS: horizontal mirror hands 1 total 5
+PHOTO_CHECK_PASS: 90deg rotation hands 1 total 5
+PHOTO_CHECK_PASS: two-copy mirrored composition hands 2 total 10
+UNCHANGED_PASS: 23 firmware/model/mailbox/requirements files byte-identical to input ZIP
+No VM/OpenCV 2.4/Python 2.7 real execution, no real-camera FPS or live ACK test in this revision. Photo check is not a labeled benchmark. Original full native SDK backend is preserved, not run here.

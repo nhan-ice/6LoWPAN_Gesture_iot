@@ -1,0 +1,10 @@
+{
+  "firmware/gesture.c": "4c42d4e56dc37670d2f730fbc7e3124409d7092c53b7e66f9669e7e286b99353",
+  "firmware/gesture.h": "62f4276650b6e7eaeb25349a5c48a693705c37dbf2994a2cb57fcb824608ed10",
+  "firmware/light-model.h": "9abae87d4a75a8c3b48eae901f52abceb5c536e96203b9d916da20d26d6c142e",
+  "firmware/gesture-net.c": "44d0105055dfea4de80983fce614d109ce79770b52998e509634bbde1648ec36",
+  "firmware/Makefile": "2395d9d462f6805512330b04f951c517d5150d88cfe5117aab705a074d6aa124",
+  "firmware/project-conf.h": "4ae7091bb13f22b69eb2e342e4aabceff769b932b5bbf4757128103bec45608d",
+  "firmware/gesture-data.c": "5ae41f365360624cff570e5d435d5289fdb0d3b70ed4b6af24f1fdb2c0bd65a9",
+  "firmware/light-model.c": "6bec0bf9747fad57998e548fcae91e6bfcce31540cf8e5e62120f66ccc804a8f"
+}

@@ -1,0 +1,26 @@
+Created /workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3/1hop_load0/scenario.csc
+Open this file in Contiki classic Cooja; allow firmware compilation.
+Use measured APPLY hops; the 1hop layout does not guarantee one-hop RPL routes.
+Running /workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3/1hop_load0
+NUMBER_MAPPING_PASS,/workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3/1hop_load0/COOJA.testlog,gestures=30,commands=50
+INTEGRATION_PASS,commands=50,hops=2..2,topology=1hop
+Created /workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3/1hop_load20/scenario.csc
+Open this file in Contiki classic Cooja; allow firmware compilation.
+Use measured APPLY hops; the 1hop layout does not guarantee one-hop RPL routes.
+Running /workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3/1hop_load20
+NUMBER_MAPPING_PASS,/workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3/1hop_load20/COOJA.testlog,gestures=30,commands=50
+INTEGRATION_PASS,commands=50,hops=2..2,topology=1hop
+Created /workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3/multihop_load0/scenario.csc
+Open this file in Contiki classic Cooja; allow firmware compilation.
+Use measured APPLY hops; the 1hop layout does not guarantee one-hop RPL routes.
+Running /workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3/multihop_load0
+NUMBER_MAPPING_PASS,/workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3/multihop_load0/COOJA.testlog,gestures=30,commands=50
+INTEGRATION_PASS,commands=50,hops=2..4,topology=multihop
+Created /workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3/multihop_load20/scenario.csc
+Open this file in Contiki classic Cooja; allow firmware compilation.
+Use measured APPLY hops; the 1hop layout does not guarantee one-hop RPL routes.
+Running /workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3/multihop_load20
+NUMBER_MAPPING_PASS,/workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3/multihop_load20/COOJA.testlog,gestures=30,commands=50
+INTEGRATION_PASS,commands=50,hops=2..4,topology=multihop
+Wrote /workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3/summary.csv
+COOJA SMOKE PASS: /workspace/scratch/a02f8d86b589/work/integration/BTL_6LoWPAN_Gesture/results/integrated_contiki3

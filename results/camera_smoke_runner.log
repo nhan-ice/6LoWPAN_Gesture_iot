@@ -1,0 +1,5 @@
+Created /workspace/scratch/a02f8d86b589/work/flexible_camera/BTL_6LoWPAN_Gesture/results/camera_local/scenario.csc
+Open this file in Contiki classic Cooja; allow firmware compilation.
+Use measured APPLY hops; the 1hop layout does not guarantee one-hop RPL routes.
+CAMERA_LOCAL_PASS: 16 gestures / 40 CoAP commands; all ACKs; five individual fingers; all splits of six; no duplicate while total stays six; 7/10 ignored
+

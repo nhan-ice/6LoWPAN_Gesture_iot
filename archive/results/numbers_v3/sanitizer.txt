@@ -1,0 +1,9 @@
+HOST_ONLY,noise=10,n=600,correct=600,accuracy=1.0000
+CM,1,0,100,0,0,0,0,0
+CM,2,0,0,100,0,0,0,0
+CM,3,0,0,0,100,0,0,0
+CM,4,0,0,0,0,100,0,0
+CM,5,0,0,0,0,0,100,0
+CM,6,0,0,0,0,0,0,100
+CORE_ASSERTIONS_PASS (not a Cooja network test)
+ASAN_UBSAN_PASS (leak detection disabled due to sandbox ptrace)

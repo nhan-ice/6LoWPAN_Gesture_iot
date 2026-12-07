@@ -1,0 +1,2376 @@
+Archive member included to satisfy reference by file (symbol)
+
+obj_cooja/mtype1.a(er-coap.o)
+                              edge-camera.co (coap_init_message)
+obj_cooja/mtype1.a(er-coap-engine.)
+                              edge-camera.co (coap_init_engine)
+obj_cooja/mtype1.a(er-coap-transac)
+                              obj_cooja/mtype1.a(er-coap-engine.) (coap_register_as_transaction_handler)
+obj_cooja/mtype1.a(er-coap-observe)
+                              obj_cooja/mtype1.a(er-coap-transac) (coap_remove_observer_by_client)
+obj_cooja/mtype1.a(er-coap-res-wel)
+                              obj_cooja/mtype1.a(er-coap-engine.) (res_well_known_core)
+obj_cooja/mtype1.a(rest-engine.o)
+                              obj_cooja/mtype1.a(er-coap-engine.) (rest_activate_resource)
+obj_cooja/mtype1.a(simEnvChange.o)
+                              obj_cooja/mtype1.o (simDontFallAsleep)
+obj_cooja/mtype1.a(cooja_mt.o)
+                              obj_cooja/mtype1.o (cooja_mt_start)
+obj_cooja/mtype1.a(cooja_mtarch.o)
+                              obj_cooja/mtype1.a(cooja_mt.o) (cooja_mtarch_init)
+obj_cooja/mtype1.a(rtimer-arch.o)
+                              obj_cooja/mtype1.o (rtimer_arch_next)
+obj_cooja/mtype1.a(beep.o)    obj_cooja/mtype1.o (beep_interface)
+obj_cooja/mtype1.a(button-sensor.o)
+                              obj_cooja/mtype1.o (button_interface)
+obj_cooja/mtype1.a(leds-arch.o)
+                              obj_cooja/mtype1.o (leds_interface)
+obj_cooja/mtype1.a(moteid.o)  obj_cooja/mtype1.o (moteid_interface)
+obj_cooja/mtype1.a(pir-sensor.o)
+                              obj_cooja/mtype1.o (pir_interface)
+obj_cooja/mtype1.a(rs232.o)   obj_cooja/mtype1.o (rs232_interface)
+obj_cooja/mtype1.a(vib-sensor.o)
+                              obj_cooja/mtype1.o (vib_interface)
+obj_cooja/mtype1.a(clock.o)   obj_cooja/mtype1.o (clock_interface)
+obj_cooja/mtype1.a(log.o)     obj_cooja/mtype1.o (simlog_interface)
+obj_cooja/mtype1.a(cfs-cooja.o)
+                              obj_cooja/mtype1.o (cfs_interface)
+obj_cooja/mtype1.a(cooja-radio.o)
+                              obj_cooja/mtype1.o (radio_interface)
+obj_cooja/mtype1.a(eeprom.o)  obj_cooja/mtype1.o (eeprom_interface)
+obj_cooja/mtype1.a(random.o)  obj_cooja/mtype1.a(moteid.o) (random_init)
+obj_cooja/mtype1.a(sensors.o)
+                              obj_cooja/mtype1.o (sensors_process)
+obj_cooja/mtype1.a(autostart.o)
+                              obj_cooja/mtype1.o (autostart_start)
+obj_cooja/mtype1.a(ctimer.o)  obj_cooja/mtype1.o (ctimer_init)
+obj_cooja/mtype1.a(etimer.o)  obj_cooja/mtype1.o (etimer_process)
+obj_cooja/mtype1.a(process.o)
+                              obj_cooja/mtype1.a(er-coap-engine.) (process_current)
+obj_cooja/mtype1.a(rtimer.o)  obj_cooja/mtype1.a(rtimer-arch.o) (rtimer_run_next)
+obj_cooja/mtype1.a(timer.o)   obj_cooja/mtype1.a(button-sensor.o) (timer_set)
+obj_cooja/mtype1.a(serial-line.o)
+                              edge-camera.co (serial_line_event_message)
+obj_cooja/mtype1.a(ringbuf.o)
+                              obj_cooja/mtype1.a(serial-line.o) (ringbuf_init)
+obj_cooja/mtype1.a(list.o)    obj_cooja/mtype1.a(rest-engine.o) (list_init)
+obj_cooja/mtype1.a(memb.o)    obj_cooja/mtype1.a(er-coap-transac) (memb_alloc)
+obj_cooja/mtype1.a(uip-ds6.o)
+                              obj_cooja/btl-network.o (uip_ds6_if)
+obj_cooja/mtype1.a(uip-ds6-route.o)
+                              obj_cooja/mtype1.a(uip-ds6.o) (uip_ds6_route_init)
+obj_cooja/mtype1.a(uip6.o)    obj_cooja/mtype1.o (uip_lladdr)
+obj_cooja/mtype1.a(uip-ds6-nbr.o)
+                              obj_cooja/mtype1.a(uip-ds6.o) (uip_ds6_neighbors_init)
+obj_cooja/mtype1.a(uip-nd6.o)
+                              obj_cooja/mtype1.a(uip-ds6-nbr.o) (uip_nd6_ns_output)
+obj_cooja/mtype1.a(sicslowpan.o)
+                              obj_cooja/mtype1.o (sicslowpan_driver)
+obj_cooja/mtype1.a(uip-packetqueue)
+                              obj_cooja/mtype1.a(uip-ds6-nbr.o) (uip_packetqueue_new)
+obj_cooja/mtype1.a(uip-debug.o)
+                              obj_cooja/mtype1.a(uip-ds6-route.o) (uip_debug_ipaddr_print)
+obj_cooja/mtype1.a(uip-udp-packet.)
+                              obj_cooja/mtype1.a(er-coap.o) (uip_udp_packet_send)
+obj_cooja/mtype1.a(tcpip.o)   obj_cooja/mtype1.a(er-coap-engine.) (tcpip_event)
+obj_cooja/mtype1.a(rpl-dag.o)
+                              obj_cooja/mtype1.a(tcpip.o) (rpl_repair_root)
+obj_cooja/mtype1.a(rpl-timers.o)
+                              obj_cooja/mtype1.a(rpl-dag.o) (rpl_reset_dio_timer)
+obj_cooja/mtype1.a(rpl-ext-header.)
+                              obj_cooja/mtype1.a(uip6.o) (rpl_verify_header)
+obj_cooja/mtype1.a(rpl.o)     obj_cooja/mtype1.a(rpl-timers.o) (rpl_get_mode)
+obj_cooja/mtype1.a(rpl-mrhof.o)
+                              obj_cooja/mtype1.a(rpl-dag.o) (rpl_mrhof)
+obj_cooja/mtype1.a(queuebuf.o)
+                              obj_cooja/mtype1.o (queuebuf_init)
+obj_cooja/mtype1.a(nbr-table.o)
+                              obj_cooja/mtype1.a(uip-ds6-route.o) (nbr_table_register)
+obj_cooja/mtype1.a(packetbuf.o)
+                              obj_cooja/mtype1.a(cooja-radio.o) (packetbuf_attrs)
+obj_cooja/mtype1.a(netstack.o)
+                              obj_cooja/mtype1.o (netstack_init)
+obj_cooja/mtype1.a(linkaddr.o)
+                              obj_cooja/mtype1.o (linkaddr_node_addr)
+obj_cooja/mtype1.a(nullrdc.o)
+                              obj_cooja/mtype1.o (nullrdc_driver)
+obj_cooja/mtype1.a(framer-802154.o)
+                              obj_cooja/mtype1.a(sicslowpan.o) (framer_802154)
+obj_cooja/mtype1.a(csma.o)    obj_cooja/mtype1.o (csma_driver)
+obj_cooja/mtype1.a(frame802154.o)
+                              obj_cooja/mtype1.a(framer-802154.o) (frame802154_hdrlen)
+obj_cooja/mtype1.a(mac.o)     obj_cooja/mtype1.a(nullrdc.o) (mac_call_sent_callback)
+obj_cooja/mtype1.a(framer.o)  obj_cooja/mtype1.a(framer-802154.o) (framer_canonical_create_and_secure)
+obj_cooja/mtype1.a(nullsec.o)
+                              obj_cooja/mtype1.a(sicslowpan.o) (nullsec_driver)
+obj_cooja/mtype1.a(watchdog.o)
+                              obj_cooja/mtype1.a(sicslowpan.o) (watchdog_periodic)
+obj_cooja/mtype1.a(rimestats.o)
+                              obj_cooja/mtype1.a(cooja-radio.o) (rimestats)
+obj_cooja/mtype1.a(stimer.o)  obj_cooja/mtype1.a(uip-ds6.o) (stimer_set)
+obj_cooja/mtype1.a(uip-icmp6.o)
+                              obj_cooja/mtype1.a(uip6.o) (uip_icmp6_input)
+obj_cooja/mtype1.a(rpl-icmp6.o)
+                              obj_cooja/mtype1.a(rpl-timers.o) (dio_output)
+obj_cooja/mtype1.a(mac-sequence.o)
+                              obj_cooja/mtype1.a(nullrdc.o) (mac_sequence_is_duplicate)
+
+Allocating common symbols
+Common symbol       size              file
+
+default_instance    0x4               obj_cooja/mtype1.a(rpl-dag.o)
+simButtonIsActive   0x1               obj_cooja/mtype1.a(button-sensor.o)
+simButtonIsDown     0x1               obj_cooja/mtype1.a(button-sensor.o)
+simOutDataBuffer    0x80              obj_cooja/mtype1.a(cooja-radio.o)
+uip_ds6_prefix_list
+                    0x60              obj_cooja/mtype1.a(uip-ds6.o)
+linkaddr_node_addr  0x8               obj_cooja/mtype1.a(linkaddr.o)
+simSerialReceivingFlag
+                    0x1               obj_cooja/mtype1.a(rs232.o)
+simEEPROMData       0x400             obj_cooja/mtype1.a(eeprom.o)
+simLoggedLength     0x4               obj_cooja/mtype1.a(log.o)
+simSerialReceivingLength
+                    0x4               obj_cooja/mtype1.a(rs232.o)
+simEtimerPending    0x4               obj_cooja/mtype1.a(simEnvChange.o)
+uip_slen            0x2               obj_cooja/mtype1.a(uip6.o)
+uip_ds6_timer_periodic
+                    0x10              obj_cooja/mtype1.a(uip-ds6.o)
+simVibChanged       0x1               obj_cooja/mtype1.a(vib-sensor.o)
+rimestats           0x48              obj_cooja/mtype1.a(rimestats.o)
+uip_ds6_netif_addr_list_offset
+                    0x1               obj_cooja/mtype1.a(uip-ds6.o)
+uip_lladdr          0x8               obj_cooja/mtype1.a(uip6.o)
+instance_table      0x124             obj_cooja/mtype1.a(rpl-dag.o)
+simProcessRunValue  0x4               obj_cooja/mtype1.a(simEnvChange.o)
+serial_line_event_message
+                    0x1               obj_cooja/mtype1.a(serial-line.o)
+uip_appdata         0x4               obj_cooja/mtype1.a(uip6.o)
+referenceVar        0x4               obj_cooja/mtype1.o
+simCurrentTime      0x4               obj_cooja/mtype1.a(clock.o)
+simVibIsActive      0x1               obj_cooja/mtype1.a(vib-sensor.o)
+simNextExpirationTime
+                    0x4               obj_cooja/mtype1.a(simEnvChange.o)
+uip_ds6_if          0xf8              obj_cooja/mtype1.a(uip-ds6.o)
+uip_flags           0x1               obj_cooja/mtype1.a(uip6.o)
+uip_ds6_timer_ra    0x8               obj_cooja/mtype1.a(uip-ds6.o)
+simSerialReceivingData
+                    0x400             obj_cooja/mtype1.a(rs232.o)
+simLoggedFlag       0x1               obj_cooja/mtype1.a(log.o)
+packetbuf_attrs     0x1e              obj_cooja/mtype1.a(packetbuf.o)
+uip_ds6_addr_size   0x1               obj_cooja/mtype1.a(uip-ds6.o)
+uip_aligned_buf     0x12c             obj_cooja/mtype1.a(uip6.o)
+simRandomSeed       0x4               obj_cooja/mtype1.a(moteid.o)
+simLoggedData       0x400             obj_cooja/mtype1.a(log.o)
+simLedsValue        0x1               obj_cooja/mtype1.a(leds-arch.o)
+uip_len             0x2               obj_cooja/mtype1.a(uip6.o)
+simButtonChanged    0x1               obj_cooja/mtype1.a(button-sensor.o)
+simPirIsActive      0x1               obj_cooja/mtype1.a(pir-sensor.o)
+simInDataBuffer     0x80              obj_cooja/mtype1.a(cooja-radio.o)
+simPirChanged       0x1               obj_cooja/mtype1.a(pir-sensor.o)
+simBeeped           0x1               obj_cooja/mtype1.a(beep.o)
+tcpip_event         0x1               obj_cooja/mtype1.a(tcpip.o)
+uip_sappdata        0x4               obj_cooja/mtype1.a(uip6.o)
+sensors_event       0x1               obj_cooja/mtype1.a(sensors.o)
+uip_udp_conns       0x180             obj_cooja/mtype1.a(uip6.o)
+frag_sender         0x8               obj_cooja/mtype1.a(sicslowpan.o)
+packetbuf_addrs     0x10              obj_cooja/mtype1.a(packetbuf.o)
+uip_udp_conn        0x4               obj_cooja/mtype1.a(uip6.o)
+simMoteIDChanged    0x1               obj_cooja/mtype1.a(moteid.o)
+sensors_flags       0x4               obj_cooja/mtype1.o
+uip_next_hdr        0x4               obj_cooja/mtype1.a(uip6.o)
+simMoteID           0x4               obj_cooja/mtype1.a(moteid.o)
+uip_conn            0x4               obj_cooja/mtype1.a(uip6.o)
+
+Discarded input sections
+
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ .group         0x0000000000000000        0x8 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+ .group         0x0000000000000000        0x8 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 edge-camera.co
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/gesture.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/gesture-data.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/light-model.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/command-protocol.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/btl-network.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/finger-stream.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(er-coap.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(er-coap-engine.)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(er-coap-transac)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(er-coap-observe)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(er-coap-res-wel)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(rest-engine.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(simEnvChange.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(cooja_mt.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(cooja_mtarch.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(rtimer-arch.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(beep.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(button-sensor.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(leds-arch.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(moteid.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(pir-sensor.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(rs232.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(vib-sensor.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(clock.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(log.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(cfs-cooja.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(cooja-radio.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(eeprom.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(random.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(sensors.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(autostart.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(ctimer.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(etimer.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(process.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(rtimer.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(timer.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(serial-line.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(ringbuf.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(list.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(memb.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(uip-ds6.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(uip-ds6-route.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(uip6.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(uip-ds6-nbr.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(uip-nd6.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(sicslowpan.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(uip-packetqueue)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(uip-debug.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(uip-udp-packet.)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(tcpip.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(rpl-dag.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(rpl-timers.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(rpl-ext-header.)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(rpl.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(rpl-mrhof.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(queuebuf.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(nbr-table.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(packetbuf.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(netstack.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(linkaddr.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(nullrdc.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(framer-802154.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(csma.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(frame802154.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(mac.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(framer.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(nullsec.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(watchdog.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(rimestats.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(stimer.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(uip-icmp6.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(rpl-icmp6.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 obj_cooja/mtype1.a(mac-sequence.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/i686-linux-gnu/5/crtendS.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+LOAD /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+LOAD edge-camera.co
+LOAD obj_cooja/mtype1.o
+LOAD obj_cooja/gesture.o
+LOAD obj_cooja/gesture-data.o
+LOAD obj_cooja/light-model.o
+LOAD obj_cooja/command-protocol.o
+LOAD obj_cooja/btl-network.o
+LOAD obj_cooja/finger-stream.o
+LOAD obj_cooja/mtype1.a
+LOAD /usr/lib/gcc/i686-linux-gnu/5/libgcc.a
+LOAD /usr/lib/gcc/i686-linux-gnu/5/libgcc_s.so
+LOAD /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/libc.so
+START GROUP
+LOAD /lib/i386-linux-gnu/libc.so.6
+LOAD /usr/lib/i386-linux-gnu/libc_nonshared.a
+LOAD /lib/i386-linux-gnu/ld-linux.so.2
+END GROUP
+LOAD /usr/lib/gcc/i686-linux-gnu/5/libgcc.a
+LOAD /usr/lib/gcc/i686-linux-gnu/5/libgcc_s.so
+LOAD /usr/lib/gcc/i686-linux-gnu/5/crtendS.o
+LOAD /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crtn.o
+                0x0000000000000114                . = (0x0 + SIZEOF_HEADERS)
+
+.note.gnu.build-id
+                0x0000000000000114       0x24
+ *(.note.gnu.build-id)
+ .note.gnu.build-id
+                0x0000000000000114       0x24 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+
+.hash
+ *(.hash)
+
+.gnu.hash       0x0000000000000138     0x133c
+ *(.gnu.hash)
+ .gnu.hash      0x0000000000000138     0x133c /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+
+.dynsym         0x0000000000001474     0x2560
+ *(.dynsym)
+ .dynsym        0x0000000000001474     0x2560 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+
+.dynstr         0x00000000000039d4     0x2866
+ *(.dynstr)
+ .dynstr        0x00000000000039d4     0x2866 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+
+.gnu.version    0x000000000000623a      0x4ac
+ *(.gnu.version)
+ .gnu.version   0x000000000000623a      0x4ac /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+
+.gnu.version_d  0x00000000000066e8        0x0
+ *(.gnu.version_d)
+ .gnu.version_d
+                0x00000000000066e8        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+
+.gnu.version_r  0x00000000000066e8       0x40
+ *(.gnu.version_r)
+ .gnu.version_r
+                0x00000000000066e8       0x40 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+
+.rel.dyn        0x0000000000006728     0x8bd0
+ *(.rel.init)
+ .rel.init      0x0000000000006728        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ *(.rel.text .rel.text.* .rel.gnu.linkonce.t.*)
+ .rel.text      0x0000000000006728     0x80d8 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ *(.rel.fini)
+ .rel.fini      0x000000000000e800        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ *(.rel.rodata .rel.rodata.* .rel.gnu.linkonce.r.*)
+ .rel.rodata    0x000000000000e800      0x7c0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ *(.rel.data.rel.ro .rel.data.rel.ro.* .rel.gnu.linkonce.d.rel.ro.*)
+ *(.rel.data .rel.data.* .rel.gnu.linkonce.d.*)
+ .rel.data.rel.local
+                0x000000000000efc0        0x8 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ .rel.data      0x000000000000efc8      0x2f8 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ *(.rel.tdata .rel.tdata.* .rel.gnu.linkonce.td.*)
+ *(.rel.tbss .rel.tbss.* .rel.gnu.linkonce.tb.*)
+ *(.rel.ctors)
+ *(.rel.dtors)
+ *(.rel.got)
+ .rel.got       0x000000000000f2c0       0x28 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ *(.rel.bss .rel.bss.* .rel.gnu.linkonce.b.*)
+ *(.rel.ifunc)
+ .rel.ifunc     0x000000000000f2e8        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ .rel.fini_array
+                0x000000000000f2e8        0x8 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ .rel.init_array
+                0x000000000000f2f0        0x8 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+
+.rel.plt        0x000000000000f2f8        0x0
+ *(.rel.plt)
+ .rel.plt       0x000000000000f2f8        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ *(.rel.iplt)
+
+.init           0x000000000000f2f8       0x23
+ *(SORT(.init))
+ .init          0x000000000000f2f8       0x1e /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+                0x000000000000f2f8                _init
+ .init          0x000000000000f316        0x5 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crtn.o
+
+.plt            0x000000000000f320       0x10
+ *(.plt)
+ .plt           0x000000000000f320       0x10 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ *(.iplt)
+
+.plt.got        0x000000000000f330       0x10
+ *(.plt.got)
+ .plt.got       0x000000000000f330       0x10 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+
+.text           0x000000000000f340    0x17d93
+ *(.text.unlikely .text.*_unlikely .text.unlikely.*)
+ .text.unlikely
+                0x000000000000f340        0x0 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+ *(.text.exit .text.exit.*)
+ *(.text.startup .text.startup.*)
+ *(.text.hot .text.hot.*)
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ .text          0x000000000000f340        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ .gnu.linkonce.t.__x86.get_pc_thunk.bx
+                0x000000000000f340        0x4 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+                0x000000000000f340                __x86.get_pc_thunk.bx
+ *fill*         0x000000000000f344        0xc 
+ .text          0x000000000000f350      0x11c /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+ .text.__x86.get_pc_thunk.dx
+                0x000000000000f46c        0x4 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+                0x000000000000f46c                __x86.get_pc_thunk.dx
+ .text          0x000000000000f470      0x993 edge-camera.co
+ .text          0x000000000000fe03      0x6e4 obj_cooja/mtype1.o
+                0x000000000000ff46                contiki_init
+                0x000000000001031b                Java_org_contikios_cooja_corecomm_Lib2_init
+                0x0000000000010352                Java_org_contikios_cooja_corecomm_Lib2_getMemory
+                0x0000000000010385                Java_org_contikios_cooja_corecomm_Lib2_setMemory
+                0x00000000000103e5                Java_org_contikios_cooja_corecomm_Lib2_tick
+                0x00000000000104d4                Java_org_contikios_cooja_corecomm_Lib2_setReferenceAddress
+ .text          0x00000000000104e7      0x5fe obj_cooja/gesture.o
+                0x000000000001056e                gesture_classify
+ .text          0x0000000000010ae5      0x313 obj_cooja/gesture-data.o
+                0x0000000000010b34                gesture_generate
+ .text          0x0000000000010df8      0x2de obj_cooja/light-model.o
+                0x0000000000010df8                wire_u16
+                0x0000000000010e19                wire_put_u16
+                0x0000000000010e44                light_init
+                0x0000000000010e66                light_op_for_number
+                0x0000000000010eb5                light_apply
+ .text          0x00000000000110d6      0xa40 obj_cooja/command-protocol.o
+                0x00000000000110d6                command_name
+                0x0000000000011205                command_encode
+                0x000000000001148f                command_decode
+                0x00000000000116e6                command_ack_encode
+                0x000000000001179f                command_ack_decode
+                0x00000000000119f0                command_ack_matches
+                0x0000000000011a57                command_apply
+ .text          0x0000000000011b16      0x133 obj_cooja/btl-network.o
+                0x0000000000011b16                node_address
+                0x0000000000011b80                network_init
+ .text          0x0000000000011c49      0x473 obj_cooja/finger-stream.o
+                0x0000000000011c49                finger_total
+                0x0000000000011ca0                finger_frame_parse
+                0x0000000000011e88                finger_gate_init
+                0x0000000000011ea3                finger_gate_update
+ .text          0x00000000000120bc     0x1d91 obj_cooja/mtype1.a(er-coap.o)
+                0x0000000000012576                coap_init_connection
+                0x00000000000125b4                coap_get_mid
+                0x00000000000125d0                coap_init_message
+                0x000000000001261f                coap_serialize_message
+                0x0000000000012c5a                coap_send_message
+                0x0000000000012cd5                coap_parse_message
+                0x0000000000013371                coap_get_query_variable
+                0x00000000000133b3                coap_get_post_variable
+                0x00000000000133fd                coap_set_status_code
+                0x0000000000013422                coap_set_token
+                0x000000000001346f                coap_get_header_content_format
+                0x00000000000134a5                coap_set_header_content_format
+                0x00000000000134d3                coap_get_header_accept
+                0x0000000000013509                coap_set_header_accept
+                0x0000000000013537                coap_get_header_max_age
+                0x0000000000013571                coap_set_header_max_age
+                0x000000000001359f                coap_get_header_etag
+                0x00000000000135da                coap_set_header_etag
+                0x0000000000013639                coap_get_header_if_match
+                0x0000000000013674                coap_set_header_if_match
+                0x00000000000136d3                coap_get_header_if_none_match
+                0x00000000000136ed                coap_set_header_if_none_match
+                0x0000000000013709                coap_get_header_proxy_uri
+                0x0000000000013740                coap_set_header_proxy_uri
+                0x0000000000013785                coap_get_header_uri_host
+                0x00000000000137bc                coap_set_header_uri_host
+                0x0000000000013801                coap_get_header_uri_path
+                0x0000000000013838                coap_set_header_uri_path
+                0x000000000001388d                coap_get_header_uri_query
+                0x00000000000138c4                coap_set_header_uri_query
+                0x0000000000013922                coap_get_header_location_path
+                0x0000000000013959                coap_set_header_location_path
+                0x00000000000139fa                coap_get_header_location_query
+                0x0000000000013a31                coap_set_header_location_query
+                0x0000000000013a86                coap_get_header_observe
+                0x0000000000013abe                coap_set_header_observe
+                0x0000000000013aec                coap_get_header_block2
+                0x0000000000013b64                coap_set_header_block2
+                0x0000000000013bef                coap_get_header_block1
+                0x0000000000013c6d                coap_set_header_block1
+                0x0000000000013cf3                coap_get_header_size2
+                0x0000000000013d2c                coap_set_header_size2
+                0x0000000000013d5d                coap_get_header_size1
+                0x0000000000013d96                coap_set_header_size1
+                0x0000000000013dc7                coap_get_payload
+                0x0000000000013e0d                coap_set_payload
+ .text          0x0000000000013e4d      0x96a obj_cooja/mtype1.a(er-coap-engine.)
+                0x00000000000144ac                coap_init_engine
+                0x00000000000144c7                coap_set_service_callback
+                0x00000000000144d5                coap_get_rest_method
+                0x0000000000014591                coap_blocking_request_callback
+                0x00000000000145bb                coap_blocking_request
+ .text          0x00000000000147b7      0x2ca obj_cooja/mtype1.a(er-coap-transac)
+                0x00000000000147b7                coap_register_as_transaction_handler
+                0x00000000000147c7                coap_new_transaction
+                0x0000000000014847                coap_send_transaction
+                0x0000000000014980                coap_clear_transaction
+                0x00000000000149c8                coap_get_transaction_by_mid
+                0x0000000000014a19                coap_check_transactions
+ .text          0x0000000000014a81      0x699 obj_cooja/mtype1.a(er-coap-observe)
+                0x0000000000014a81                coap_add_observer
+                0x0000000000014b33                coap_remove_observer
+                0x0000000000014b63                coap_remove_observer_by_client
+                0x0000000000014be1                coap_remove_observer_by_token
+                0x0000000000014c8a                coap_remove_observer_by_uri
+                0x0000000000014d4e                coap_remove_observer_by_mid
+                0x0000000000014de0                coap_notify_observers
+                0x0000000000014fef                coap_observe_handler
+ .text          0x000000000001511a      0x2ce obj_cooja/mtype1.a(er-coap-res-wel)
+                0x000000000001511a                well_known_core_get_handler
+ .text          0x00000000000153e8      0x49a obj_cooja/mtype1.a(rest-engine.o)
+                0x00000000000153e8                rest_init_engine
+                0x000000000001542d                rest_activate_resource
+                0x0000000000015494                rest_get_resources
+                0x000000000001549e                rest_invoke_restful_service
+ .text          0x0000000000015882       0x65 obj_cooja/mtype1.a(simEnvChange.o)
+                0x0000000000015882                doActionsBeforeTick
+                0x00000000000158b4                doActionsAfterTick
+ .text          0x00000000000158e7       0xc2 obj_cooja/mtype1.a(cooja_mt.o)
+                0x00000000000158e7                cooja_mt_init
+                0x00000000000158f5                cooja_mt_remove
+                0x0000000000015903                cooja_mt_start
+                0x000000000001592d                cooja_mt_exec
+                0x0000000000015963                cooja_mt_exit
+                0x0000000000015986                cooja_mt_yield
+ .text          0x00000000000159a9      0x114 obj_cooja/mtype1.a(cooja_mtarch.o)
+                0x00000000000159a9                cooja_mtarch_init
+                0x00000000000159af                cooja_mtarch_start
+                0x0000000000015a22                cooja_sw
+                0x0000000000015a45                cooja_mtarch_exec
+                0x0000000000015a62                cooja_mtarch_remove
+                0x0000000000015a68                cooja_mtarch_yield
+                0x0000000000015a73                cooja_mtarch_pstop
+                0x0000000000015a79                cooja_mtarch_pstart
+                0x0000000000015a7f                cooja_mtarch_stack_usage
+ .text          0x0000000000015abd       0xc4 obj_cooja/mtype1.a(rtimer-arch.o)
+                0x0000000000015abd                rtimer_arch_init
+                0x0000000000015ae1                rtimer_arch_schedule
+                0x0000000000015af9                rtimer_arch_next
+                0x0000000000015b03                rtimer_arch_pending
+                0x0000000000015b0d                rtimer_arch_check
+                0x0000000000015b3f                rtimer_arch_now
+ .text          0x0000000000015b81       0x81 obj_cooja/mtype1.a(beep.o)
+                0x0000000000015b81                beep_alarm
+                0x0000000000015b8e                beep_beep
+                0x0000000000015b9b                beep
+                0x0000000000015ba8                beep_down
+                0x0000000000015bb5                beep_on
+                0x0000000000015bc2                beep_off
+                0x0000000000015bcf                beep_spinup
+                0x0000000000015bdc                beep_quick
+                0x0000000000015be9                beep_long
+ .text          0x0000000000015c02      0x10d obj_cooja/mtype1.a(button-sensor.o)
+ .text          0x0000000000015d0f       0x49 obj_cooja/mtype1.a(leds-arch.o)
+                0x0000000000015d0f                leds_arch_init
+                0x0000000000015d1c                leds_arch_get
+                0x0000000000015d28                leds_arch_set
+ .text          0x0000000000015d58       0x35 obj_cooja/mtype1.a(moteid.o)
+ .text          0x0000000000015d8d       0xb7 obj_cooja/mtype1.a(pir-sensor.o)
+ .text          0x0000000000015e44      0x145 obj_cooja/mtype1.a(rs232.o)
+                0x0000000000015e44                rs232_init
+                0x0000000000015e4a                rs232_set_speed
+                0x0000000000015e59                rs232_set_input
+                0x0000000000015e67                rs232_send
+                0x0000000000015e8b                rs232_print
+                0x0000000000015ea7                slip_arch_writeb
+ .text          0x0000000000015f89       0xb7 obj_cooja/mtype1.a(vib-sensor.o)
+ .text          0x0000000000016040       0x38 obj_cooja/mtype1.a(clock.o)
+                0x0000000000016040                clock_init
+                0x0000000000016046                clock_time
+                0x0000000000016050                clock_seconds
+                0x0000000000016066                clock_delay
+ .text          0x0000000000016078      0x219 obj_cooja/mtype1.a(log.o)
+                0x0000000000016078                simlog_char
+                0x00000000000160bb                simlog
+                0x0000000000016131                log_message
+                0x0000000000016162                log_set_putchar_with_slip
+                0x0000000000016170                log_putchar
+                0x00000000000161eb                log_puts
+                0x0000000000016213                log_printf
+ .text          0x0000000000016291      0x282 obj_cooja/mtype1.a(cfs-cooja.o)
+                0x0000000000016291                cfs_open
+                0x00000000000162dc                cfs_close
+                0x00000000000162e9                cfs_read
+                0x000000000001637e                cfs_write
+                0x0000000000016441                cfs_seek
+                0x00000000000164c9                cfs_remove
+                0x00000000000164ed                cfs_opendir
+                0x00000000000164f7                cfs_readdir
+                0x0000000000016501                cfs_closedir
+ .text          0x0000000000016513      0x3dc obj_cooja/mtype1.a(cooja-radio.o)
+                0x000000000001653d                radio_set_channel
+                0x000000000001654b                radio_set_txpower
+                0x0000000000016563                radio_signal_strength_last
+                0x000000000001656d                radio_signal_strength_current
+                0x0000000000016577                radio_LQI
+ .text          0x00000000000168ef       0xee obj_cooja/mtype1.a(eeprom.o)
+                0x00000000000168ef                eeprom_init
+                0x00000000000168f5                eeprom_read
+                0x0000000000016963                eeprom_write
+ .text          0x00000000000169dd       0x2d obj_cooja/mtype1.a(random.o)
+                0x00000000000169dd                random_init
+                0x00000000000169fd                random_rand
+ .text          0x0000000000016a0a      0x29c obj_cooja/mtype1.a(sensors.o)
+                0x0000000000016a45                sensors_first
+                0x0000000000016a4f                sensors_next
+                0x0000000000016a69                sensors_changed
+                0x0000000000016a9d                sensors_find
+ .text          0x0000000000016ca6       0x92 obj_cooja/mtype1.a(autostart.o)
+                0x0000000000016ca6                autostart_start
+                0x0000000000016cf0                autostart_exit
+ .text          0x0000000000016d38      0x332 obj_cooja/mtype1.a(ctimer.o)
+                0x0000000000016e60                ctimer_init
+                0x0000000000016e93                ctimer_set
+                0x0000000000016f13                ctimer_reset
+                0x0000000000016f67                ctimer_restart
+                0x0000000000016fbb                ctimer_stop
+                0x000000000001700b                ctimer_expired
+ .text          0x000000000001706a      0x410 obj_cooja/mtype1.a(etimer.o)
+                0x000000000001728e                etimer_request_poll
+                0x0000000000017317                etimer_set
+                0x0000000000017340                etimer_reset
+                0x0000000000017366                etimer_restart
+                0x000000000001738c                etimer_adjust
+                0x00000000000173a9                etimer_expired
+                0x00000000000173bc                etimer_expiration_time
+                0x00000000000173ce                etimer_start_time
+                0x00000000000173d8                etimer_pending
+                0x00000000000173ea                etimer_next_expiration_time
+                0x0000000000017404                etimer_stop
+ .text          0x000000000001747a      0x545 obj_cooja/mtype1.a(process.o)
+                0x000000000001747a                process_alloc_event
+                0x000000000001748f                process_start
+                0x0000000000017669                process_exit
+                0x0000000000017686                process_init
+                0x000000000001784e                process_run
+                0x0000000000017881                process_nevents
+                0x000000000001789c                process_post
+                0x0000000000017946                process_post_synch
+                0x000000000001797b                process_poll
+                0x00000000000179ab                process_is_running
+ .text          0x00000000000179bf       0xc6 obj_cooja/mtype1.a(rtimer.o)
+                0x00000000000179bf                rtimer_init
+                0x00000000000179cd                rtimer_set
+                0x0000000000017a27                rtimer_run_next
+ .text          0x0000000000017a85       0x9c obj_cooja/mtype1.a(timer.o)
+                0x0000000000017a85                timer_set
+                0x0000000000017aa3                timer_reset
+                0x0000000000017abb                timer_restart
+                0x0000000000017ad0                timer_expired
+                0x0000000000017afd                timer_remaining
+ .text          0x0000000000017b21      0x1eb obj_cooja/mtype1.a(serial-line.o)
+                0x0000000000017b21                serial_line_input_byte
+                0x0000000000017cd7                serial_line_init
+ .text          0x0000000000017d0c      0x156 obj_cooja/mtype1.a(ringbuf.o)
+                0x0000000000017d0c                ringbuf_init
+                0x0000000000017d3e                ringbuf_put
+                0x0000000000017dbc                ringbuf_get
+                0x0000000000017e29                ringbuf_size
+                0x0000000000017e3b                ringbuf_elements
+ .text          0x0000000000017e62      0x24a obj_cooja/mtype1.a(list.o)
+                0x0000000000017e62                list_init
+                0x0000000000017e71                list_head
+                0x0000000000017e7b                list_copy
+                0x0000000000017e8b                list_tail
+                0x0000000000017ec1                list_add
+                0x0000000000017f0d                list_push
+                0x0000000000017f39                list_chop
+                0x0000000000017fa3                list_pop
+                0x0000000000017fcb                list_remove
+                0x0000000000018033                list_length
+                0x0000000000018061                list_insert
+                0x0000000000018095                list_item_next
+ .text          0x00000000000180ac      0x1b8 obj_cooja/mtype1.a(memb.o)
+                0x00000000000180ac                memb_init
+                0x0000000000018101                memb_alloc
+                0x0000000000018166                memb_free
+                0x00000000000181e1                memb_inmemb
+                0x0000000000018220                memb_numfree
+ .text          0x0000000000018264      0xae5 obj_cooja/mtype1.a(uip-ds6.o)
+                0x0000000000018264                uip_ds6_init
+                0x000000000001840f                uip_ds6_periodic
+                0x000000000001849b                uip_ds6_list_loop
+                0x000000000001853f                uip_ds6_prefix_add
+                0x00000000000185eb                uip_ds6_prefix_rm
+                0x00000000000185fe                uip_ds6_prefix_lookup
+                0x000000000001863d                uip_ds6_is_addr_onlink
+                0x00000000000186b0                uip_ds6_addr_add
+                0x00000000000187d0                uip_ds6_addr_rm
+                0x0000000000018879                uip_ds6_addr_lookup
+                0x00000000000188b2                uip_ds6_get_link_local
+                0x0000000000018933                uip_ds6_get_global
+                0x00000000000189b4                uip_ds6_maddr_add
+                0x0000000000018a14                uip_ds6_maddr_rm
+                0x0000000000018a27                uip_ds6_maddr_lookup
+                0x0000000000018a60                uip_ds6_aaddr_add
+                0x0000000000018ac0                uip_ds6_aaddr_rm
+                0x0000000000018ad3                uip_ds6_aaddr_lookup
+                0x0000000000018b0c                uip_ds6_select_src
+                0x0000000000018c55                uip_ds6_set_addr_iid
+                0x0000000000018c80                get_match_length
+                0x0000000000018d11                uip_ds6_compute_reachable_time
+ .text          0x0000000000018d49      0x92b obj_cooja/mtype1.a(uip-ds6-route.o)
+                0x0000000000018dc0                uip_ds6_notification_add
+                0x0000000000018df2                uip_ds6_notification_rm
+                0x0000000000018e0f                uip_ds6_route_init
+                0x0000000000018eae                uip_ds6_route_nexthop
+                0x0000000000018edd                uip_ds6_route_head
+                0x0000000000018ef6                uip_ds6_route_next
+                0x0000000000018f1f                uip_ds6_route_num_routes
+                0x0000000000018f29                uip_ds6_route_lookup
+                0x0000000000018ff0                uip_ds6_route_add
+                0x0000000000019202                uip_ds6_route_rm
+                0x00000000000193b8                uip_ds6_route_rm_by_nexthop
+                0x00000000000193f7                uip_ds6_defrt_add
+                0x00000000000194a8                uip_ds6_defrt_rm
+                0x0000000000019529                uip_ds6_defrt_lookup
+                0x0000000000019583                uip_ds6_defrt_choose
+                0x00000000000195f9                uip_ds6_defrt_periodic
+ .text          0x0000000000019674     0x11f7 obj_cooja/mtype1.a(uip6.o)
+                0x0000000000019723                uip_chksum
+                0x0000000000019804                uip_icmp6chksum
+                0x0000000000019819                uip_udpchksum
+                0x000000000001982e                uip_init
+                0x0000000000019889                remove_ext_hdr
+                0x000000000001995a                uip_udp_new
+                0x0000000000019caa                uip_process
+                0x000000000001a766                uip_htons
+                0x000000000001a788                uip_htonl
+                0x000000000001a7c6                uip_send
+ .text          0x000000000001a86b      0x5c7 obj_cooja/mtype1.a(uip-ds6-nbr.o)
+                0x000000000001a888                uip_ds6_neighbors_init
+                0x000000000001a8a7                uip_ds6_nbr_add
+                0x000000000001a965                uip_ds6_nbr_rm
+                0x000000000001a9a9                uip_ds6_nbr_get_ipaddr
+                0x000000000001a9be                uip_ds6_nbr_get_ll
+                0x000000000001a9da                uip_ds6_nbr_num
+                0x000000000001aa23                uip_ds6_nbr_lookup
+                0x000000000001aa86                uip_ds6_nbr_ll_lookup
+                0x000000000001aaa2                uip_ds6_nbr_ipaddr_from_lladdr
+                0x000000000001aacb                uip_ds6_nbr_lladdr_from_ipaddr
+                0x000000000001aaff                uip_ds6_link_neighbor_callback
+                0x000000000001ab42                uip_ds6_neighbor_periodic
+                0x000000000001adad                uip_ds6_get_least_lifetime_neighbor
+ .text          0x000000000001ae32      0xdac obj_cooja/mtype1.a(uip-nd6.o)
+                0x000000000001b446                uip_nd6_ns_output
+                0x000000000001bbb5                uip_nd6_init
+ .text          0x000000000001bbde     0x2129 obj_cooja/mtype1.a(sicslowpan.o)
+                0x000000000001bc70                rime_sniffer_add
+                0x000000000001bc7e                rime_sniffer_remove
+                0x000000000001dca1                sicslowpan_init
+                0x000000000001dcfd                sicslowpan_get_last_rssi
+ .text          0x000000000001dd07      0x146 obj_cooja/mtype1.a(uip-packetqueue)
+                0x000000000001dd35                uip_packetqueue_new
+                0x000000000001dd44                uip_packetqueue_alloc
+                0x000000000001dd9f                uip_packetqueue_free
+                0x000000000001dde6                uip_packetqueue_buf
+                0x000000000001de03                uip_packetqueue_buflen
+                0x000000000001de24                uip_packetqueue_set_buflen
+ .text          0x000000000001de4d      0x13b obj_cooja/mtype1.a(uip-debug.o)
+                0x000000000001de4d                uip_debug_ipaddr_print
+                0x000000000001df20                uip_debug_lladdr_print
+ .text          0x000000000001df88      0x12c obj_cooja/mtype1.a(uip-udp-packet.)
+                0x000000000001df88                uip_udp_packet_send
+                0x000000000001dfe7                uip_udp_packet_sendto
+ .text          0x000000000001e0b4      0x855 obj_cooja/mtype1.a(tcpip.o)
+                0x000000000001e0b4                tcpip_output
+                0x000000000001e0e5                tcpip_set_outputfunc
+                0x000000000001e15e                udp_attach
+                0x000000000001e184                udp_new
+                0x000000000001e1d6                udp_broadcast_new
+                0x000000000001e348                tcpip_input
+                0x000000000001e375                tcpip_ipv6_output
+                0x000000000001e805                tcpip_poll_udp
+                0x000000000001e823                tcpip_uipcall
+ .text          0x000000000001e909     0x231f obj_cooja/mtype1.a(rpl-dag.o)
+                0x000000000001e909                rpl_print_neighbor_list
+                0x000000000001eaa6                rpl_get_nbr
+                0x000000000001eb04                rpl_dag_init
+                0x000000000001eb23                rpl_get_parent
+                0x000000000001eb45                rpl_get_parent_rank
+                0x000000000001eb78                rpl_get_parent_link_metric
+                0x000000000001ebab                rpl_get_parent_ipaddr
+                0x000000000001eec5                rpl_set_root
+                0x000000000001f11d                rpl_repair_root
+                0x000000000001f359                rpl_set_prefix
+                0x000000000001f449                rpl_set_default_route
+                0x000000000001f4f8                rpl_alloc_instance
+                0x000000000001f588                rpl_alloc_dag
+                0x000000000001f638                rpl_set_default_instance
+                0x000000000001f646                rpl_get_default_instance
+                0x000000000001f650                rpl_free_instance
+                0x000000000001f710                rpl_free_dag
+                0x000000000001f775                rpl_add_parent
+                0x000000000001f849                rpl_find_parent
+                0x000000000001f8a9                rpl_find_parent_any_dag
+                0x000000000001f8ea                rpl_select_dag
+                0x000000000001fc93                rpl_select_parent
+                0x000000000001fcf7                rpl_remove_parent
+                0x000000000001fd22                rpl_nullify_parent
+                0x000000000001fdc0                rpl_move_parent
+                0x000000000001fe63                rpl_get_any_dag
+                0x000000000001fec2                rpl_get_instance
+                0x000000000001ff23                rpl_find_of
+                0x000000000001ff60                rpl_join_instance
+                0x000000000002020e                rpl_add_dag
+                0x00000000000205e8                rpl_local_repair
+                0x000000000002068f                rpl_recalculate_ranks
+                0x000000000002071d                rpl_process_parent_event
+                0x00000000000207a1                rpl_process_dio
+                0x0000000000020c0b                rpl_lock_parent
+ .text          0x0000000000020c28      0x732 obj_cooja/mtype1.a(rpl-timers.o)
+                0x0000000000020e62                rpl_reset_periodic_timer
+                0x0000000000020ead                rpl_reset_dio_timer
+                0x00000000000210c7                rpl_schedule_dao
+                0x00000000000210e3                rpl_schedule_dao_immediately
+                0x00000000000210fc                rpl_cancel_dao
+                0x0000000000021309                rpl_schedule_probing
+ .text          0x000000000002135a      0xb85 obj_cooja/mtype1.a(rpl-ext-header.)
+                0x0000000000021377                rpl_verify_header
+                0x0000000000021769                rpl_update_header_empty
+                0x0000000000021a91                rpl_update_header_final
+                0x0000000000021c21                rpl_remove_header
+                0x0000000000021d2a                rpl_invert_header
+                0x0000000000021ebc                rpl_insert_header
+ .text          0x0000000000021edf      0x49b obj_cooja/mtype1.a(rpl.o)
+                0x0000000000021edf                rpl_get_mode
+                0x0000000000021ee9                rpl_set_mode
+                0x0000000000021f58                rpl_purge_routes
+                0x0000000000022056                rpl_remove_routes
+                0x00000000000220a3                rpl_remove_routes_by_nexthop
+                0x0000000000022113                rpl_add_route
+                0x000000000002217f                rpl_link_neighbor_callback
+                0x000000000002227e                rpl_ipv6_neighbor_callback
+                0x00000000000222ee                rpl_init
+ .text          0x000000000002237a      0x2a7 obj_cooja/mtype1.a(rpl-mrhof.o)
+ .text          0x0000000000022621      0x2e4 obj_cooja/mtype1.a(queuebuf.o)
+                0x000000000002262b                queuebuf_init
+                0x0000000000022654                queuebuf_numfree
+                0x000000000002266c                queuebuf_new_from_packetbuf
+                0x000000000002270b                queuebuf_update_attr_from_packetbuf
+                0x0000000000022740                queuebuf_update_from_packetbuf
+                0x0000000000022790                queuebuf_free
+                0x00000000000227d9                queuebuf_to_packetbuf
+                0x0000000000022845                queuebuf_dataptr
+                0x000000000002287f                queuebuf_datalen
+                0x00000000000228a2                queuebuf_addr
+                0x00000000000228d4                queuebuf_attr
+                0x00000000000228ff                queuebuf_debug_print
+ .text          0x0000000000022905      0x68c obj_cooja/mtype1.a(nbr-table.o)
+                0x0000000000022ceb                nbr_table_register
+                0x0000000000022d33                nbr_table_head
+                0x0000000000022d8e                nbr_table_next
+                0x0000000000022def                nbr_table_add_lladdr
+                0x0000000000022ead                nbr_table_get_from_lladdr
+                0x0000000000022ef9                nbr_table_remove
+                0x0000000000022f31                nbr_table_lock
+                0x0000000000022f4b                nbr_table_unlock
+                0x0000000000022f65                nbr_table_get_lladdr
+ .text          0x0000000000022f91      0x486 obj_cooja/mtype1.a(packetbuf.o)
+                0x0000000000022f91                packetbuf_clear
+                0x0000000000022fc9                packetbuf_clear_hdr
+                0x0000000000022fd6                packetbuf_copyfrom
+                0x0000000000023025                packetbuf_compact
+                0x0000000000023091                packetbuf_copyto_hdr
+                0x00000000000230e3                packetbuf_copyto
+                0x00000000000231b1                packetbuf_hdralloc
+                0x00000000000231f9                packetbuf_hdr_remove
+                0x0000000000023212                packetbuf_hdrreduce
+                0x0000000000023258                packetbuf_set_datalen
+                0x0000000000023272                packetbuf_dataptr
+                0x000000000002328b                packetbuf_hdrptr
+                0x00000000000232a2                packetbuf_datalen
+                0x00000000000232ae                packetbuf_hdrlen
+                0x00000000000232dc                packetbuf_totlen
+                0x00000000000232f2                packetbuf_attr_clear
+                0x000000000002334a                packetbuf_attr_copyto
+                0x00000000000233a2                packetbuf_attr_copyfrom
+                0x00000000000233fa                packetbuf_holds_broadcast
+ .text          0x0000000000023417       0x25 obj_cooja/mtype1.a(netstack.o)
+                0x0000000000023417                netstack_init
+ .text          0x000000000002343c       0x4f obj_cooja/mtype1.a(linkaddr.o)
+                0x000000000002343c                linkaddr_copy
+                0x0000000000023452                linkaddr_cmp
+                0x0000000000023475                linkaddr_set_node_addr
+ .text          0x000000000002348b      0x434 obj_cooja/mtype1.a(nullrdc.o)
+ .text          0x00000000000238bf      0x3f4 obj_cooja/mtype1.a(framer-802154.o)
+ .text          0x0000000000023cb3      0x73f obj_cooja/mtype1.a(csma.o)
+ .text          0x00000000000243f2      0x61b obj_cooja/mtype1.a(frame802154.o)
+                0x00000000000244fb                frame802154_hdrlen
+                0x0000000000024565                frame802154_create
+                0x0000000000024747                frame802154_parse
+ .text          0x0000000000024a0d       0x38 obj_cooja/mtype1.a(mac.o)
+                0x0000000000024a0d                mac_call_sent_callback
+ .text          0x0000000000024a45       0x32 obj_cooja/mtype1.a(framer.o)
+                0x0000000000024a45                framer_canonical_create_and_secure
+ .text          0x0000000000024a77       0x84 obj_cooja/mtype1.a(nullsec.o)
+ .text          0x0000000000024afb       0x1e obj_cooja/mtype1.a(watchdog.o)
+                0x0000000000024afb                watchdog_init
+                0x0000000000024b01                watchdog_start
+                0x0000000000024b07                watchdog_periodic
+                0x0000000000024b0d                watchdog_stop
+                0x0000000000024b13                watchdog_reboot
+ .text          0x0000000000024b19        0x0 obj_cooja/mtype1.a(rimestats.o)
+ .text          0x0000000000024b19       0xb2 obj_cooja/mtype1.a(stimer.o)
+                0x0000000000024b19                stimer_set
+                0x0000000000024b37                stimer_reset
+                0x0000000000024b4f                stimer_restart
+                0x0000000000024b64                stimer_expired
+                0x0000000000024b8f                stimer_remaining
+                0x0000000000024bb3                stimer_elapsed
+ .text          0x0000000000024bcb      0xb2f obj_cooja/mtype1.a(uip-icmp6.o)
+                0x0000000000024c40                uip_icmp6_input
+                0x0000000000024c97                uip_icmp6_register_input_handler
+                0x0000000000024f94                uip_icmp6_error_output
+                0x00000000000252c6                uip_icmp6_send
+                0x0000000000025682                uip_icmp6_echo_reply_callback_add
+                0x00000000000256b4                uip_icmp6_echo_reply_callback_rm
+                0x00000000000256d1                uip_icmp6_init
+ .text          0x00000000000256fa     0x1859 obj_cooja/mtype1.a(rpl-icmp6.o)
+                0x0000000000025978                dis_output
+                0x000000000002608a                dio_output
+                0x0000000000026b89                dao_output
+                0x0000000000026be6                dao_output_target
+                0x0000000000026ea5                dao_ack_output
+                0x0000000000026f0a                rpl_icmp6_register_handlers
+ .text          0x0000000000026f53      0x180 obj_cooja/mtype1.a(mac-sequence.o)
+                0x0000000000026f8a                mac_sequence_is_duplicate
+                0x000000000002700c                mac_sequence_register_seqno
+ .text          0x00000000000270d3        0x0 /usr/lib/gcc/i686-linux-gnu/5/crtendS.o
+ .text          0x00000000000270d3        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crtn.o
+ *(.gnu.warning)
+
+.fini           0x00000000000270d4       0x14
+ *(SORT(.fini))
+ .fini          0x00000000000270d4        0xf /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+                0x00000000000270d4                _fini
+ .fini          0x00000000000270e3        0x5 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crtn.o
+                [!provide]                        PROVIDE (__etext, .)
+                [!provide]                        PROVIDE (_etext, .)
+                [!provide]                        PROVIDE (etext, .)
+
+.rodata         0x0000000000027100      0xb98
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata        0x0000000000027100      0x1d7 edge-camera.co
+                0x0000000000027138                autostart_processes
+ *fill*         0x00000000000272d7        0x1 
+ .rodata        0x00000000000272d8      0x133 obj_cooja/mtype1.o
+ *fill*         0x000000000002740b        0x1 
+ .rodata        0x000000000002740c       0x38 obj_cooja/light-model.o
+ .rodata        0x0000000000027444       0xcb obj_cooja/command-protocol.o
+ .rodata        0x000000000002750f       0x3f obj_cooja/btl-network.o
+ *fill*         0x000000000002754e        0x2 
+ .rodata        0x0000000000027550      0x184 obj_cooja/mtype1.a(er-coap.o)
+ *fill*         0x00000000000276d4        0xc 
+ .rodata        0x00000000000276e0      0x18c obj_cooja/mtype1.a(er-coap-engine.)
+                0x0000000000027760                coap_rest_implementation
+ .rodata        0x000000000002786c       0x11 obj_cooja/mtype1.a(er-coap-observe)
+ .rodata        0x000000000002787d       0x19 obj_cooja/mtype1.a(er-coap-res-wel)
+ .rodata        0x0000000000027896        0xc obj_cooja/mtype1.a(rest-engine.o)
+ *fill*         0x00000000000278a2        0x2 
+ .rodata        0x00000000000278a4        0x8 obj_cooja/mtype1.a(beep.o)
+                0x00000000000278a4                beep_interface
+ .rodata        0x00000000000278ac       0x20 obj_cooja/mtype1.a(button-sensor.o)
+                0x00000000000278ac                button_interface
+                0x00000000000278bc                button_sensor
+ .rodata        0x00000000000278cc        0x8 obj_cooja/mtype1.a(leds-arch.o)
+                0x00000000000278cc                leds_interface
+ .rodata        0x00000000000278d4        0x8 obj_cooja/mtype1.a(moteid.o)
+                0x00000000000278d4                moteid_interface
+ .rodata        0x00000000000278dc       0x1c obj_cooja/mtype1.a(pir-sensor.o)
+                0x00000000000278dc                pir_interface
+                0x00000000000278e8                pir_sensor
+ .rodata        0x00000000000278f8        0xe obj_cooja/mtype1.a(rs232.o)
+                0x00000000000278f8                rs232_interface
+ *fill*         0x0000000000027906        0x2 
+ .rodata        0x0000000000027908       0x24 obj_cooja/mtype1.a(vib-sensor.o)
+                0x0000000000027908                vib_interface
+                0x000000000002791c                vib_sensor
+ .rodata        0x000000000002792c        0x8 obj_cooja/mtype1.a(clock.o)
+                0x000000000002792c                clock_interface
+ .rodata        0x0000000000027934        0x8 obj_cooja/mtype1.a(log.o)
+                0x0000000000027934                simlog_interface
+ .rodata        0x000000000002793c       0x2f obj_cooja/mtype1.a(cfs-cooja.o)
+                0x000000000002793c                cfs_interface
+ *fill*         0x000000000002796b       0x15 
+ .rodata        0x0000000000027980       0x58 obj_cooja/mtype1.a(cooja-radio.o)
+                0x0000000000027980                radio_interface
+                0x00000000000279a0                cooja_radio_driver
+ .rodata        0x00000000000279d8        0x8 obj_cooja/mtype1.a(eeprom.o)
+                0x00000000000279d8                eeprom_interface
+ .rodata        0x00000000000279e0        0x8 obj_cooja/mtype1.a(sensors.o)
+ .rodata        0x00000000000279e8        0xf obj_cooja/mtype1.a(ctimer.o)
+ .rodata        0x00000000000279f7        0xc obj_cooja/mtype1.a(etimer.o)
+ .rodata        0x0000000000027a03        0xe obj_cooja/mtype1.a(serial-line.o)
+ *fill*         0x0000000000027a11        0x3 
+ .rodata        0x0000000000027a14       0xf4 obj_cooja/mtype1.a(uip6.o)
+ .rodata        0x0000000000027b08       0x2c obj_cooja/mtype1.a(sicslowpan.o)
+                0x0000000000027b08                unc_llconf
+                0x0000000000027b0c                unc_ctxconf
+                0x0000000000027b10                unc_mxconf
+                0x0000000000027b14                llprefix
+                0x0000000000027b28                sicslowpan_driver
+ .rodata        0x0000000000027b34       0x2b obj_cooja/mtype1.a(uip-debug.o)
+ .rodata        0x0000000000027b5f       0x29 obj_cooja/mtype1.a(tcpip.o)
+ .rodata        0x0000000000027b88       0x70 obj_cooja/mtype1.a(rpl-dag.o)
+ .rodata        0x0000000000027bf8        0x8 obj_cooja/mtype1.a(linkaddr.o)
+                0x0000000000027bf8                linkaddr_null
+ .rodata        0x0000000000027c00       0x40 obj_cooja/mtype1.a(nullrdc.o)
+                0x0000000000027c20                nullrdc_driver
+ .rodata        0x0000000000027c40       0x14 obj_cooja/mtype1.a(framer-802154.o)
+                0x0000000000027c44                framer_802154
+ .rodata        0x0000000000027c54       0x24 obj_cooja/mtype1.a(csma.o)
+                0x0000000000027c5c                csma_driver
+ .rodata        0x0000000000027c78       0x20 obj_cooja/mtype1.a(nullsec.o)
+                0x0000000000027c80                nullsec_driver
+
+.rodata1
+ *(.rodata1)
+
+.eh_frame_hdr   0x0000000000027c98     0x14f4
+ *(.eh_frame_hdr)
+ .eh_frame_hdr  0x0000000000027c98     0x14f4 edge-camera.co
+                0x0000000000027c98                __GNU_EH_FRAME_HDR
+ *(.eh_frame_entry .eh_frame_entry.*)
+
+.eh_frame       0x000000000002918c     0x551c
+ *(.eh_frame)
+ .eh_frame      0x000000000002918c       0x3c /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+                                         0x40 (size before relaxing)
+ .eh_frame      0x00000000000291c8       0x90 edge-camera.co
+                                         0xa8 (size before relaxing)
+ .eh_frame      0x0000000000029258      0x148 obj_cooja/mtype1.o
+                                        0x160 (size before relaxing)
+ .eh_frame      0x00000000000293a0       0x64 obj_cooja/gesture.o
+                                         0x7c (size before relaxing)
+ .eh_frame      0x0000000000029404       0x64 obj_cooja/gesture-data.o
+                                         0x7c (size before relaxing)
+ .eh_frame      0x0000000000029468       0xa0 obj_cooja/light-model.o
+                                         0xb8 (size before relaxing)
+ .eh_frame      0x0000000000029508      0x194 obj_cooja/command-protocol.o
+                                        0x1ac (size before relaxing)
+ .eh_frame      0x000000000002969c       0x40 obj_cooja/btl-network.o
+                                         0x58 (size before relaxing)
+ .eh_frame      0x00000000000296dc       0x80 obj_cooja/finger-stream.o
+                                         0x98 (size before relaxing)
+ .eh_frame      0x000000000002975c      0x6d0 obj_cooja/mtype1.a(er-coap.o)
+                                        0x6e8 (size before relaxing)
+ .eh_frame      0x0000000000029e2c       0xe8 obj_cooja/mtype1.a(er-coap-engine.)
+                                        0x100 (size before relaxing)
+ .eh_frame      0x0000000000029f14       0xc4 obj_cooja/mtype1.a(er-coap-transac)
+                                         0xdc (size before relaxing)
+ .eh_frame      0x0000000000029fd8      0x118 obj_cooja/mtype1.a(er-coap-observe)
+                                        0x130 (size before relaxing)
+ .eh_frame      0x000000000002a0f0       0x24 obj_cooja/mtype1.a(er-coap-res-wel)
+                                         0x3c (size before relaxing)
+ .eh_frame      0x000000000002a114       0xa4 obj_cooja/mtype1.a(rest-engine.o)
+                                         0xbc (size before relaxing)
+ .eh_frame      0x000000000002a1b8       0x40 obj_cooja/mtype1.a(simEnvChange.o)
+                                         0x58 (size before relaxing)
+ .eh_frame      0x000000000002a1f8       0xc0 obj_cooja/mtype1.a(cooja_mt.o)
+                                         0xd8 (size before relaxing)
+ .eh_frame      0x000000000002a2b8      0x120 obj_cooja/mtype1.a(cooja_mtarch.o)
+                                        0x138 (size before relaxing)
+ .eh_frame      0x000000000002a3d8       0xc0 obj_cooja/mtype1.a(rtimer-arch.o)
+                                         0xd8 (size before relaxing)
+ .eh_frame      0x000000000002a498      0x160 obj_cooja/mtype1.a(beep.o)
+                                        0x178 (size before relaxing)
+ .eh_frame      0x000000000002a5f8       0xa0 obj_cooja/mtype1.a(button-sensor.o)
+                                         0xb8 (size before relaxing)
+ .eh_frame      0x000000000002a698       0xa0 obj_cooja/mtype1.a(leds-arch.o)
+                                         0xb8 (size before relaxing)
+ .eh_frame      0x000000000002a738       0x40 obj_cooja/mtype1.a(moteid.o)
+                                         0x58 (size before relaxing)
+ .eh_frame      0x000000000002a778       0xa0 obj_cooja/mtype1.a(pir-sensor.o)
+                                         0xb8 (size before relaxing)
+ .eh_frame      0x000000000002a818      0x100 obj_cooja/mtype1.a(rs232.o)
+                                        0x118 (size before relaxing)
+ .eh_frame      0x000000000002a918       0xa0 obj_cooja/mtype1.a(vib-sensor.o)
+                                         0xb8 (size before relaxing)
+ .eh_frame      0x000000000002a9b8       0xc0 obj_cooja/mtype1.a(clock.o)
+                                         0xd8 (size before relaxing)
+ .eh_frame      0x000000000002aa78      0x120 obj_cooja/mtype1.a(log.o)
+                                        0x138 (size before relaxing)
+ .eh_frame      0x000000000002ab98      0x160 obj_cooja/mtype1.a(cfs-cooja.o)
+                                        0x178 (size before relaxing)
+ .eh_frame      0x000000000002acf8      0x2e0 obj_cooja/mtype1.a(cooja-radio.o)
+                                        0x2f8 (size before relaxing)
+ .eh_frame      0x000000000002afd8       0xa0 obj_cooja/mtype1.a(eeprom.o)
+                                         0xb8 (size before relaxing)
+ .eh_frame      0x000000000002b078       0x40 obj_cooja/mtype1.a(random.o)
+                                         0x58 (size before relaxing)
+ .eh_frame      0x000000000002b0b8       0xc0 obj_cooja/mtype1.a(sensors.o)
+                                         0xd8 (size before relaxing)
+ .eh_frame      0x000000000002b178       0x40 obj_cooja/mtype1.a(autostart.o)
+                                         0x58 (size before relaxing)
+ .eh_frame      0x000000000002b1b8       0xe0 obj_cooja/mtype1.a(ctimer.o)
+                                         0xf8 (size before relaxing)
+ .eh_frame      0x000000000002b298      0x1c0 obj_cooja/mtype1.a(etimer.o)
+                                        0x1d8 (size before relaxing)
+ .eh_frame      0x000000000002b458      0x1c4 obj_cooja/mtype1.a(process.o)
+                                        0x1dc (size before relaxing)
+ .eh_frame      0x000000000002b61c       0x60 obj_cooja/mtype1.a(rtimer.o)
+                                         0x78 (size before relaxing)
+ .eh_frame      0x000000000002b67c       0xa4 obj_cooja/mtype1.a(timer.o)
+                                         0xbc (size before relaxing)
+ .eh_frame      0x000000000002b720       0x60 obj_cooja/mtype1.a(serial-line.o)
+                                         0x78 (size before relaxing)
+ .eh_frame      0x000000000002b780       0xa0 obj_cooja/mtype1.a(ringbuf.o)
+                                         0xb8 (size before relaxing)
+ .eh_frame      0x000000000002b820      0x180 obj_cooja/mtype1.a(list.o)
+                                        0x198 (size before relaxing)
+ .eh_frame      0x000000000002b9a0       0xa0 obj_cooja/mtype1.a(memb.o)
+                                         0xb8 (size before relaxing)
+ .eh_frame      0x000000000002ba40      0x2c8 obj_cooja/mtype1.a(uip-ds6.o)
+                                        0x2e0 (size before relaxing)
+ .eh_frame      0x000000000002bd08      0x280 obj_cooja/mtype1.a(uip-ds6-route.o)
+                                        0x298 (size before relaxing)
+ .eh_frame      0x000000000002bf88      0x1a8 obj_cooja/mtype1.a(uip6.o)
+                                        0x1c0 (size before relaxing)
+ .eh_frame      0x000000000002c130      0x1c0 obj_cooja/mtype1.a(uip-ds6-nbr.o)
+                                        0x1d8 (size before relaxing)
+ .eh_frame      0x000000000002c2f0       0xac obj_cooja/mtype1.a(uip-nd6.o)
+                                         0xc4 (size before relaxing)
+ .eh_frame      0x000000000002c39c      0x294 obj_cooja/mtype1.a(sicslowpan.o)
+                                        0x2ac (size before relaxing)
+ .eh_frame      0x000000000002c630       0xe0 obj_cooja/mtype1.a(uip-packetqueue)
+                                         0xf8 (size before relaxing)
+ .eh_frame      0x000000000002c710       0x40 obj_cooja/mtype1.a(uip-debug.o)
+                                         0x58 (size before relaxing)
+ .eh_frame      0x000000000002c750       0x40 obj_cooja/mtype1.a(uip-udp-packet.)
+                                         0x58 (size before relaxing)
+ .eh_frame      0x000000000002c790      0x1c4 obj_cooja/mtype1.a(tcpip.o)
+                                        0x1dc (size before relaxing)
+ .eh_frame      0x000000000002c954      0x638 obj_cooja/mtype1.a(rpl-dag.o)
+                                        0x650 (size before relaxing)
+ .eh_frame      0x000000000002cf8c      0x1cc obj_cooja/mtype1.a(rpl-timers.o)
+                                        0x1e4 (size before relaxing)
+ .eh_frame      0x000000000002d158      0x10c obj_cooja/mtype1.a(rpl-ext-header.)
+                                        0x124 (size before relaxing)
+ .eh_frame      0x000000000002d264      0x120 obj_cooja/mtype1.a(rpl.o)
+                                        0x138 (size before relaxing)
+ .eh_frame      0x000000000002d384       0xe0 obj_cooja/mtype1.a(rpl-mrhof.o)
+                                         0xf8 (size before relaxing)
+ .eh_frame      0x000000000002d464      0x1a0 obj_cooja/mtype1.a(queuebuf.o)
+                                        0x1b8 (size before relaxing)
+ .eh_frame      0x000000000002d604      0x26c obj_cooja/mtype1.a(nbr-table.o)
+                                        0x284 (size before relaxing)
+ .eh_frame      0x000000000002d870      0x26c obj_cooja/mtype1.a(packetbuf.o)
+                                        0x284 (size before relaxing)
+ .eh_frame      0x000000000002dadc       0x20 obj_cooja/mtype1.a(netstack.o)
+                                         0x38 (size before relaxing)
+ .eh_frame      0x000000000002dafc       0x60 obj_cooja/mtype1.a(linkaddr.o)
+                                         0x78 (size before relaxing)
+ .eh_frame      0x000000000002db5c      0x16c obj_cooja/mtype1.a(nullrdc.o)
+                                        0x184 (size before relaxing)
+ .eh_frame      0x000000000002dcc8      0x124 obj_cooja/mtype1.a(framer-802154.o)
+                                        0x13c (size before relaxing)
+ .eh_frame      0x000000000002ddec      0x1c4 obj_cooja/mtype1.a(csma.o)
+                                        0x1dc (size before relaxing)
+ .eh_frame      0x000000000002dfb0       0xa0 obj_cooja/mtype1.a(frame802154.o)
+                                         0xb8 (size before relaxing)
+ .eh_frame      0x000000000002e050       0x20 obj_cooja/mtype1.a(mac.o)
+                                         0x38 (size before relaxing)
+ .eh_frame      0x000000000002e070       0x20 obj_cooja/mtype1.a(framer.o)
+                                         0x38 (size before relaxing)
+ .eh_frame      0x000000000002e090       0xc0 obj_cooja/mtype1.a(nullsec.o)
+                                         0xd8 (size before relaxing)
+ .eh_frame      0x000000000002e150       0xa0 obj_cooja/mtype1.a(watchdog.o)
+                                         0xb8 (size before relaxing)
+ .eh_frame      0x000000000002e1f0       0xc4 obj_cooja/mtype1.a(stimer.o)
+                                         0xdc (size before relaxing)
+ .eh_frame      0x000000000002e2b4      0x160 obj_cooja/mtype1.a(uip-icmp6.o)
+                                        0x178 (size before relaxing)
+ .eh_frame      0x000000000002e414      0x208 obj_cooja/mtype1.a(rpl-icmp6.o)
+                                        0x220 (size before relaxing)
+ .eh_frame      0x000000000002e61c       0x88 obj_cooja/mtype1.a(mac-sequence.o)
+                                         0xa0 (size before relaxing)
+ .eh_frame      0x000000000002e6a4        0x4 /usr/lib/gcc/i686-linux-gnu/5/crtendS.o
+ *(.eh_frame.*)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges .exception_ranges*)
+                0x000000000002ff10                . = DATA_SEGMENT_ALIGN (0x1000, 0x1000)
+
+.eh_frame
+ *(.eh_frame)
+ *(.eh_frame.*)
+
+.gnu_extab
+ *(.gnu_extab)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+
+.exception_ranges
+ *(.exception_ranges .exception_ranges*)
+
+.tdata
+ *(.tdata .tdata.* .gnu.linkonce.td.*)
+
+.tbss
+ *(.tbss .tbss.* .gnu.linkonce.tb.*)
+ *(.tcommon)
+
+.preinit_array
+ *(.preinit_array)
+
+.init_array     0x000000000002ff10        0x4
+ *(SORT(.init_array.*) SORT(.ctors.*))
+ *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
+ .init_array    0x000000000002ff10        0x4 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+
+.fini_array     0x000000000002ff14        0x4
+ *(SORT(.fini_array.*) SORT(.dtors.*))
+ *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
+ .fini_array    0x000000000002ff14        0x4 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+
+.ctors
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .ctors)
+ *(SORT(.ctors.*))
+ *(.ctors)
+
+.dtors
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .dtors)
+ *(SORT(.dtors.*))
+ *(.dtors)
+
+.jcr            0x000000000002ff18        0x4
+ *(.jcr)
+ .jcr           0x000000000002ff18        0x0 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+ .jcr           0x000000000002ff18        0x4 /usr/lib/gcc/i686-linux-gnu/5/crtendS.o
+
+.data.rel.ro
+ *(.data.rel.ro.local* .gnu.linkonce.d.rel.ro.local.*)
+ *(.data.rel.ro .data.rel.ro.* .gnu.linkonce.d.rel.ro.*)
+
+.dynamic        0x000000000002ff1c       0xd0
+ *(.dynamic)
+ .dynamic       0x000000000002ff1c       0xd0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+                0x000000000002ff1c                _DYNAMIC
+
+.got            0x000000000002ffec       0x14
+ *(.got)
+ .got           0x000000000002ffec       0x14 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ *(.igot)
+                0x0000000000030ff4                . = DATA_SEGMENT_RELRO_END (., (SIZEOF (.got.plt) >= 0xc)?0xc:0x0)
+
+.got.plt        0x0000000000030000        0xc
+ *(.got.plt)
+ .got.plt       0x0000000000030000        0xc /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+                0x0000000000030000                _GLOBAL_OFFSET_TABLE_
+ *(.igot.plt)
+
+.data           0x0000000000030020      0x2cc
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data          0x0000000000030020        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ .data          0x0000000000030020        0x0 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+ .data.rel.local
+                0x0000000000030020        0x4 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+                0x0000000000030020                __dso_handle
+ .data          0x0000000000030024       0x21 edge-camera.co
+                0x0000000000030024                edge_camera_process
+                0x0000000000030034                camera_input_process
+ *fill*         0x0000000000030045       0x1b 
+ .data          0x0000000000030060       0x44 obj_cooja/mtype1.o
+                0x0000000000030060                simInterfaces
+                0x0000000000030094                sensors
+ .data          0x00000000000300a4        0x0 obj_cooja/gesture.o
+ .data          0x00000000000300a4        0x0 obj_cooja/gesture-data.o
+ .data          0x00000000000300a4        0x0 obj_cooja/light-model.o
+ .data          0x00000000000300a4        0x0 obj_cooja/command-protocol.o
+ .data          0x00000000000300a4        0x0 obj_cooja/btl-network.o
+ .data          0x00000000000300a4        0x0 obj_cooja/finger-stream.o
+ .data          0x00000000000300a4        0x4 obj_cooja/mtype1.a(er-coap.o)
+                0x00000000000300a4                coap_error_message
+ .data          0x00000000000300a8       0x10 obj_cooja/mtype1.a(er-coap-engine.)
+                0x00000000000300a8                coap_engine
+ .data          0x00000000000300b8       0x10 obj_cooja/mtype1.a(er-coap-transac)
+ .data          0x00000000000300c8       0x10 obj_cooja/mtype1.a(er-coap-observe)
+ *fill*         0x00000000000300d8        0x8 
+ .data          0x00000000000300e0       0x24 obj_cooja/mtype1.a(er-coap-res-wel)
+                0x00000000000300e0                res_well_known_core
+ .data          0x0000000000030104       0x18 obj_cooja/mtype1.a(rest-engine.o)
+                0x0000000000030104                rest_engine_process
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(simEnvChange.o)
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(cooja_mt.o)
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(cooja_mtarch.o)
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(rtimer-arch.o)
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(beep.o)
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(button-sensor.o)
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(leds-arch.o)
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(moteid.o)
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(pir-sensor.o)
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(rs232.o)
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(vib-sensor.o)
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(clock.o)
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(log.o)
+ .data          0x000000000003011c        0x0 obj_cooja/mtype1.a(cfs-cooja.o)
+ .data          0x000000000003011c       0x28 obj_cooja/mtype1.a(cooja-radio.o)
+                0x000000000003011c                simRadioHWOn
+                0x0000000000030120                simSignalStrength
+                0x0000000000030124                simLastSignalStrength
+                0x0000000000030128                simPower
+                0x000000000003012c                simRadioChannel
+                0x0000000000030130                simLQI
+                0x0000000000030134                cooja_radio_process
+ .data          0x0000000000030144        0x0 obj_cooja/mtype1.a(eeprom.o)
+ .data          0x0000000000030144        0x0 obj_cooja/mtype1.a(random.o)
+ .data          0x0000000000030144       0x10 obj_cooja/mtype1.a(sensors.o)
+                0x0000000000030144                sensors_process
+ .data          0x0000000000030154        0x0 obj_cooja/mtype1.a(autostart.o)
+ .data          0x0000000000030154       0x14 obj_cooja/mtype1.a(ctimer.o)
+                0x0000000000030158                ctimer_process
+ .data          0x0000000000030168       0x10 obj_cooja/mtype1.a(etimer.o)
+                0x0000000000030168                etimer_process
+ .data          0x0000000000030178        0x0 obj_cooja/mtype1.a(process.o)
+ .data          0x0000000000030178        0x0 obj_cooja/mtype1.a(rtimer.o)
+ .data          0x0000000000030178        0x0 obj_cooja/mtype1.a(timer.o)
+ .data          0x0000000000030178       0x10 obj_cooja/mtype1.a(serial-line.o)
+                0x0000000000030178                serial_line_process
+ .data          0x0000000000030188        0x0 obj_cooja/mtype1.a(ringbuf.o)
+ .data          0x0000000000030188        0x0 obj_cooja/mtype1.a(list.o)
+ .data          0x0000000000030188        0x0 obj_cooja/mtype1.a(memb.o)
+ .data          0x0000000000030188        0x0 obj_cooja/mtype1.a(uip-ds6.o)
+ .data          0x0000000000030188       0x44 obj_cooja/mtype1.a(uip-ds6-route.o)
+ .data          0x00000000000301cc        0x0 obj_cooja/mtype1.a(uip6.o)
+ .data          0x00000000000301cc       0x14 obj_cooja/mtype1.a(uip-ds6-nbr.o)
+                0x00000000000301dc                ds6_neighbors
+ .data          0x00000000000301e0       0x18 obj_cooja/mtype1.a(uip-nd6.o)
+ .data          0x00000000000301f8        0x0 obj_cooja/mtype1.a(sicslowpan.o)
+ .data          0x00000000000301f8        0xc obj_cooja/mtype1.a(uip-packetqueue)
+ .data          0x0000000000030204        0x0 obj_cooja/mtype1.a(uip-debug.o)
+ .data          0x0000000000030204        0x0 obj_cooja/mtype1.a(uip-udp-packet.)
+ .data          0x0000000000030204       0x10 obj_cooja/mtype1.a(tcpip.o)
+                0x0000000000030204                tcpip_process
+ .data          0x0000000000030214       0x14 obj_cooja/mtype1.a(rpl-dag.o)
+                0x0000000000030224                rpl_parents
+ .data          0x0000000000030228        0x0 obj_cooja/mtype1.a(rpl-timers.o)
+ .data          0x0000000000030228        0x0 obj_cooja/mtype1.a(rpl-ext-header.)
+ .data          0x0000000000030228        0x0 obj_cooja/mtype1.a(rpl.o)
+ .data          0x0000000000030228       0x1c obj_cooja/mtype1.a(rpl-mrhof.o)
+                0x0000000000030228                rpl_mrhof
+ .data          0x0000000000030244       0x18 obj_cooja/mtype1.a(queuebuf.o)
+ .data          0x000000000003025c       0x10 obj_cooja/mtype1.a(nbr-table.o)
+ .data          0x000000000003026c        0x4 obj_cooja/mtype1.a(packetbuf.o)
+ .data          0x0000000000030270        0x0 obj_cooja/mtype1.a(netstack.o)
+ .data          0x0000000000030270        0x0 obj_cooja/mtype1.a(linkaddr.o)
+ .data          0x0000000000030270        0x0 obj_cooja/mtype1.a(nullrdc.o)
+ .data          0x0000000000030270        0x0 obj_cooja/mtype1.a(framer-802154.o)
+ .data          0x0000000000030270       0x28 obj_cooja/mtype1.a(csma.o)
+ .data          0x0000000000030298        0x0 obj_cooja/mtype1.a(frame802154.o)
+ .data          0x0000000000030298        0x0 obj_cooja/mtype1.a(mac.o)
+ .data          0x0000000000030298        0x0 obj_cooja/mtype1.a(framer.o)
+ .data          0x0000000000030298        0x0 obj_cooja/mtype1.a(nullsec.o)
+ .data          0x0000000000030298        0x0 obj_cooja/mtype1.a(watchdog.o)
+ .data          0x0000000000030298        0x0 obj_cooja/mtype1.a(rimestats.o)
+ .data          0x0000000000030298        0x0 obj_cooja/mtype1.a(stimer.o)
+ .data          0x0000000000030298       0x20 obj_cooja/mtype1.a(uip-icmp6.o)
+ .data          0x00000000000302b8       0x34 obj_cooja/mtype1.a(rpl-icmp6.o)
+ .data          0x00000000000302ec        0x0 obj_cooja/mtype1.a(mac-sequence.o)
+ .data          0x00000000000302ec        0x0 /usr/lib/gcc/i686-linux-gnu/5/crtendS.o
+ .data          0x00000000000302ec        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crtn.o
+
+.tm_clone_table
+                0x00000000000302ec        0x0
+ .tm_clone_table
+                0x00000000000302ec        0x0 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+ .tm_clone_table
+                0x00000000000302ec        0x0 /usr/lib/gcc/i686-linux-gnu/5/crtendS.o
+
+.data1
+ *(.data1)
+                0x00000000000302ec                _edata = .
+                [!provide]                        PROVIDE (edata, .)
+                0x00000000000302ec                . = .
+                0x00000000000302ec                __bss_start = .
+
+.bss            0x0000000000030300     0x7028
+ *(.dynbss)
+ .dynbss        0x0000000000030300        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ .bss           0x0000000000030300        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crti.o
+ .bss           0x0000000000030300        0x1 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+ *fill*         0x0000000000030301       0x1f 
+ .bss           0x0000000000030320      0x1c0 edge-camera.co
+ .bss           0x00000000000304e0     0x2030 obj_cooja/mtype1.o
+ .bss           0x0000000000032510        0x0 obj_cooja/gesture.o
+ .bss           0x0000000000032510        0x4 obj_cooja/gesture-data.o
+ .bss           0x0000000000032514        0x0 obj_cooja/light-model.o
+ .bss           0x0000000000032514        0x0 obj_cooja/command-protocol.o
+ .bss           0x0000000000032514        0x0 obj_cooja/btl-network.o
+ .bss           0x0000000000032514        0x0 obj_cooja/finger-stream.o
+ .bss           0x0000000000032514        0xa obj_cooja/mtype1.a(er-coap.o)
+                0x0000000000032514                erbium_status_code
+ *fill*         0x000000000003251e        0x2 
+ .bss           0x0000000000032520      0x199 obj_cooja/mtype1.a(er-coap-engine.)
+ *fill*         0x00000000000326b9        0x7 
+ .bss           0x00000000000326c0      0x308 obj_cooja/mtype1.a(er-coap-transac)
+ .bss           0x00000000000329c8       0x14 obj_cooja/mtype1.a(er-coap-observe)
+ .bss           0x00000000000329dc        0x0 obj_cooja/mtype1.a(er-coap-res-wel)
+ .bss           0x00000000000329dc        0x8 obj_cooja/mtype1.a(rest-engine.o)
+ .bss           0x00000000000329e4        0x1 obj_cooja/mtype1.a(simEnvChange.o)
+                0x00000000000329e4                simDontFallAsleep
+ *fill*         0x00000000000329e5        0x3 
+ .bss           0x00000000000329e8        0x4 obj_cooja/mtype1.a(cooja_mt.o)
+ .bss           0x00000000000329ec        0x4 obj_cooja/mtype1.a(cooja_mtarch.o)
+ .bss           0x00000000000329f0        0xc obj_cooja/mtype1.a(rtimer-arch.o)
+ .bss           0x00000000000329fc        0x0 obj_cooja/mtype1.a(beep.o)
+ .bss           0x00000000000329fc        0x8 obj_cooja/mtype1.a(button-sensor.o)
+ .bss           0x0000000000032a04        0x0 obj_cooja/mtype1.a(leds-arch.o)
+ .bss           0x0000000000032a04        0x0 obj_cooja/mtype1.a(moteid.o)
+ .bss           0x0000000000032a04        0x1 obj_cooja/mtype1.a(pir-sensor.o)
+                0x0000000000032a04                simPirValue
+ *fill*         0x0000000000032a05        0x3 
+ .bss           0x0000000000032a08        0x4 obj_cooja/mtype1.a(rs232.o)
+ .bss           0x0000000000032a0c        0x1 obj_cooja/mtype1.a(vib-sensor.o)
+                0x0000000000032a0c                simVibValue
+ .bss           0x0000000000032a0d        0x0 obj_cooja/mtype1.a(clock.o)
+ *fill*         0x0000000000032a0d       0x13 
+ .bss           0x0000000000032a20      0x420 obj_cooja/mtype1.a(log.o)
+ .bss           0x0000000000032e40      0xfbc obj_cooja/mtype1.a(cfs-cooja.o)
+                0x0000000000032e40                simCFSData
+                0x0000000000033de0                simCFSChanged
+                0x0000000000033de4                simCFSRead
+                0x0000000000033de8                simCFSWritten
+ .bss           0x0000000000033dfc       0x10 obj_cooja/mtype1.a(cooja-radio.o)
+                0x0000000000033dfc                simReceiving
+                0x0000000000033e00                simInSize
+                0x0000000000033e04                simOutSize
+ .bss           0x0000000000033e0c        0xc obj_cooja/mtype1.a(eeprom.o)
+                0x0000000000033e0c                simEEPROMChanged
+                0x0000000000033e10                simEEPROMRead
+                0x0000000000033e14                simEEPROMWritten
+ .bss           0x0000000000033e18        0x0 obj_cooja/mtype1.a(random.o)
+ .bss           0x0000000000033e18        0xc obj_cooja/mtype1.a(sensors.o)
+ .bss           0x0000000000033e24        0x0 obj_cooja/mtype1.a(autostart.o)
+ .bss           0x0000000000033e24        0x5 obj_cooja/mtype1.a(ctimer.o)
+ *fill*         0x0000000000033e29        0x3 
+ .bss           0x0000000000033e2c        0x8 obj_cooja/mtype1.a(etimer.o)
+ *fill*         0x0000000000033e34        0xc 
+ .bss           0x0000000000033e40      0x1b1 obj_cooja/mtype1.a(process.o)
+                0x0000000000033e40                process_list
+                0x0000000000033e44                process_current
+ *fill*         0x0000000000033ff1        0x3 
+ .bss           0x0000000000033ff4        0x4 obj_cooja/mtype1.a(rtimer.o)
+ .bss           0x0000000000033ff8        0x0 obj_cooja/mtype1.a(timer.o)
+ *fill*         0x0000000000033ff8        0x8 
+ .bss           0x0000000000034000      0x140 obj_cooja/mtype1.a(serial-line.o)
+ .bss           0x0000000000034140        0x0 obj_cooja/mtype1.a(ringbuf.o)
+ .bss           0x0000000000034140        0x0 obj_cooja/mtype1.a(list.o)
+ .bss           0x0000000000034140        0x0 obj_cooja/mtype1.a(memb.o)
+ .bss           0x0000000000034140       0x20 obj_cooja/mtype1.a(uip-ds6.o)
+ .bss           0x0000000000034160      0x428 obj_cooja/mtype1.a(uip-ds6-route.o)
+ .bss           0x0000000000034588        0x6 obj_cooja/mtype1.a(uip6.o)
+                0x0000000000034588                uip_ext_bitmap
+                0x0000000000034589                uip_ext_len
+                0x000000000003458a                uip_ext_opt_offset
+ *fill*         0x000000000003458e       0x12 
+ .bss           0x00000000000345a0      0x2c0 obj_cooja/mtype1.a(uip-ds6-nbr.o)
+ .bss           0x0000000000034860       0x14 obj_cooja/mtype1.a(uip-nd6.o)
+ *fill*         0x0000000000034874        0xc 
+ .bss           0x0000000000034880      0x180 obj_cooja/mtype1.a(sicslowpan.o)
+ .bss           0x0000000000034a00      0x2d0 obj_cooja/mtype1.a(uip-packetqueue)
+ .bss           0x0000000000034cd0        0x0 obj_cooja/mtype1.a(uip-debug.o)
+ .bss           0x0000000000034cd0        0x0 obj_cooja/mtype1.a(uip-udp-packet.)
+ .bss           0x0000000000034cd0       0x16 obj_cooja/mtype1.a(tcpip.o)
+ *fill*         0x0000000000034ce6       0x1a 
+ .bss           0x0000000000034d00      0x140 obj_cooja/mtype1.a(rpl-dag.o)
+ .bss           0x0000000000034e40       0x23 obj_cooja/mtype1.a(rpl-timers.o)
+ .bss           0x0000000000034e63        0x0 obj_cooja/mtype1.a(rpl-ext-header.)
+ *fill*         0x0000000000034e63        0x1 
+ .bss           0x0000000000034e64        0x4 obj_cooja/mtype1.a(rpl.o)
+ .bss           0x0000000000034e68        0x0 obj_cooja/mtype1.a(rpl-mrhof.o)
+ *fill*         0x0000000000034e68       0x18 
+ .bss           0x0000000000034e80      0xb80 obj_cooja/mtype1.a(queuebuf.o)
+ .bss           0x0000000000035a00      0x124 obj_cooja/mtype1.a(nbr-table.o)
+ *fill*         0x0000000000035b24       0x1c 
+ .bss           0x0000000000035b40       0xd4 obj_cooja/mtype1.a(packetbuf.o)
+ .bss           0x0000000000035c14        0x0 obj_cooja/mtype1.a(netstack.o)
+ .bss           0x0000000000035c14        0x0 obj_cooja/mtype1.a(linkaddr.o)
+ .bss           0x0000000000035c14        0x0 obj_cooja/mtype1.a(nullrdc.o)
+ .bss           0x0000000000035c14        0x2 obj_cooja/mtype1.a(framer-802154.o)
+ *fill*         0x0000000000035c16        0xa 
+ .bss           0x0000000000035c20      0x248 obj_cooja/mtype1.a(csma.o)
+ .bss           0x0000000000035e68        0x0 obj_cooja/mtype1.a(frame802154.o)
+ .bss           0x0000000000035e68        0x0 obj_cooja/mtype1.a(mac.o)
+ .bss           0x0000000000035e68        0x0 obj_cooja/mtype1.a(framer.o)
+ .bss           0x0000000000035e68        0x0 obj_cooja/mtype1.a(nullsec.o)
+ .bss           0x0000000000035e68        0x0 obj_cooja/mtype1.a(watchdog.o)
+ .bss           0x0000000000035e68        0x0 obj_cooja/mtype1.a(rimestats.o)
+ .bss           0x0000000000035e68        0x0 obj_cooja/mtype1.a(stimer.o)
+ .bss           0x0000000000035e68       0x18 obj_cooja/mtype1.a(uip-icmp6.o)
+ .bss           0x0000000000035e80        0x0 obj_cooja/mtype1.a(rpl-icmp6.o)
+ .bss           0x0000000000035e80       0x90 obj_cooja/mtype1.a(mac-sequence.o)
+ .bss           0x0000000000035f10        0x0 /usr/lib/gcc/i686-linux-gnu/5/crtendS.o
+ .bss           0x0000000000035f10        0x0 /usr/lib/gcc/i686-linux-gnu/5/../../../i386-linux-gnu/crtn.o
+ *(COMMON)
+ COMMON         0x0000000000035f10        0x8 obj_cooja/mtype1.o
+                0x0000000000035f10                referenceVar
+                0x0000000000035f14                sensors_flags
+ COMMON         0x0000000000035f18        0xc obj_cooja/mtype1.a(simEnvChange.o)
+                0x0000000000035f18                simEtimerPending
+                0x0000000000035f1c                simProcessRunValue
+                0x0000000000035f20                simNextExpirationTime
+ COMMON         0x0000000000035f24        0x1 obj_cooja/mtype1.a(beep.o)
+                0x0000000000035f24                simBeeped
+ COMMON         0x0000000000035f25        0x3 obj_cooja/mtype1.a(button-sensor.o)
+                0x0000000000035f25                simButtonIsActive
+                0x0000000000035f26                simButtonIsDown
+                0x0000000000035f27                simButtonChanged
+ COMMON         0x0000000000035f28        0x1 obj_cooja/mtype1.a(leds-arch.o)
+                0x0000000000035f28                simLedsValue
+ *fill*         0x0000000000035f29        0x3 
+ COMMON         0x0000000000035f2c        0xc obj_cooja/mtype1.a(moteid.o)
+                0x0000000000035f2c                simRandomSeed
+                0x0000000000035f30                simMoteIDChanged
+                0x0000000000035f34                simMoteID
+ COMMON         0x0000000000035f38        0x2 obj_cooja/mtype1.a(pir-sensor.o)
+                0x0000000000035f38                simPirIsActive
+                0x0000000000035f39                simPirChanged
+ *fill*         0x0000000000035f3a        0x6 
+ COMMON         0x0000000000035f40      0x420 obj_cooja/mtype1.a(rs232.o)
+                0x0000000000035f40                simSerialReceivingFlag
+                0x0000000000035f44                simSerialReceivingLength
+                0x0000000000035f60                simSerialReceivingData
+ COMMON         0x0000000000036360        0x2 obj_cooja/mtype1.a(vib-sensor.o)
+                0x0000000000036360                simVibChanged
+                0x0000000000036361                simVibIsActive
+ *fill*         0x0000000000036362        0x2 
+ COMMON         0x0000000000036364        0x4 obj_cooja/mtype1.a(clock.o)
+                0x0000000000036364                simCurrentTime
+ *fill*         0x0000000000036368       0x18 
+ COMMON         0x0000000000036380      0x420 obj_cooja/mtype1.a(log.o)
+                0x0000000000036380                simLoggedLength
+                0x0000000000036384                simLoggedFlag
+                0x00000000000363a0                simLoggedData
+ COMMON         0x00000000000367a0      0x100 obj_cooja/mtype1.a(cooja-radio.o)
+                0x00000000000367a0                simOutDataBuffer
+                0x0000000000036820                simInDataBuffer
+ COMMON         0x00000000000368a0      0x400 obj_cooja/mtype1.a(eeprom.o)
+                0x00000000000368a0                simEEPROMData
+ COMMON         0x0000000000036ca0        0x1 obj_cooja/mtype1.a(sensors.o)
+                0x0000000000036ca0                sensors_event
+ COMMON         0x0000000000036ca1        0x1 obj_cooja/mtype1.a(serial-line.o)
+                0x0000000000036ca1                serial_line_event_message
+ *fill*         0x0000000000036ca2       0x1e 
+ COMMON         0x0000000000036cc0      0x181 obj_cooja/mtype1.a(uip-ds6.o)
+                0x0000000000036cc0                uip_ds6_prefix_list
+                0x0000000000036d20                uip_ds6_timer_periodic
+                0x0000000000036d30                uip_ds6_netif_addr_list_offset
+                0x0000000000036d40                uip_ds6_if
+                0x0000000000036e38                uip_ds6_timer_ra
+                0x0000000000036e40                uip_ds6_addr_size
+ *fill*         0x0000000000036e41       0x1f 
+ COMMON         0x0000000000036e60      0x2ec obj_cooja/mtype1.a(uip6.o)
+                0x0000000000036e60                uip_slen
+                0x0000000000036e64                uip_lladdr
+                0x0000000000036e6c                uip_appdata
+                0x0000000000036e70                uip_flags
+                0x0000000000036e80                uip_aligned_buf
+                0x0000000000036fac                uip_len
+                0x0000000000036fb0                uip_sappdata
+                0x0000000000036fc0                uip_udp_conns
+                0x0000000000037140                uip_udp_conn
+                0x0000000000037144                uip_next_hdr
+                0x0000000000037148                uip_conn
+ COMMON         0x000000000003714c        0x8 obj_cooja/mtype1.a(sicslowpan.o)
+                0x000000000003714c                frag_sender
+ COMMON         0x0000000000037154        0x1 obj_cooja/mtype1.a(tcpip.o)
+                0x0000000000037154                tcpip_event
+ *fill*         0x0000000000037155        0xb 
+ COMMON         0x0000000000037160      0x144 obj_cooja/mtype1.a(rpl-dag.o)
+                0x0000000000037160                default_instance
+                0x0000000000037180                instance_table
+ COMMON         0x00000000000372a4       0x30 obj_cooja/mtype1.a(packetbuf.o)
+                0x00000000000372a4                packetbuf_attrs
+                0x00000000000372c4                packetbuf_addrs
+ COMMON         0x00000000000372d4        0x8 obj_cooja/mtype1.a(linkaddr.o)
+                0x00000000000372d4                linkaddr_node_addr
+ *fill*         0x00000000000372dc        0x4 
+ COMMON         0x00000000000372e0       0x48 obj_cooja/mtype1.a(rimestats.o)
+                0x00000000000372e0                rimestats
+                0x0000000000037328                . = ALIGN ((. != 0x0)?0x4:0x1)
+                0x0000000000037328                . = ALIGN (0x4)
+                0x0000000000037328                . = SEGMENT_START ("ldata-segment", .)
+                0x0000000000037328                . = ALIGN (0x4)
+                0x0000000000037328                _end = .
+                [!provide]                        PROVIDE (end, .)
+                0x0000000000037328                . = DATA_SEGMENT_END (.)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x35
+ *(.comment)
+ .comment       0x0000000000000000       0x35 /usr/lib/gcc/i686-linux-gnu/5/crtbeginS.o
+                                         0x36 (size before relaxing)
+ .comment       0x0000000000000035       0x36 edge-camera.co
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.o
+ .comment       0x0000000000000035       0x36 obj_cooja/gesture.o
+ .comment       0x0000000000000035       0x36 obj_cooja/gesture-data.o
+ .comment       0x0000000000000035       0x36 obj_cooja/light-model.o
+ .comment       0x0000000000000035       0x36 obj_cooja/command-protocol.o
+ .comment       0x0000000000000035       0x36 obj_cooja/btl-network.o
+ .comment       0x0000000000000035       0x36 obj_cooja/finger-stream.o
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(er-coap.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(er-coap-engine.)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(er-coap-transac)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(er-coap-observe)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(er-coap-res-wel)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(rest-engine.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(simEnvChange.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(cooja_mt.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(cooja_mtarch.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(rtimer-arch.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(beep.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(button-sensor.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(leds-arch.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(moteid.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(pir-sensor.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(rs232.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(vib-sensor.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(clock.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(log.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(cfs-cooja.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(cooja-radio.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(eeprom.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(random.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(sensors.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(autostart.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(ctimer.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(etimer.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(process.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(rtimer.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(timer.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(serial-line.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(ringbuf.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(list.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(memb.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(uip-ds6.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(uip-ds6-route.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(uip6.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(uip-ds6-nbr.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(uip-nd6.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(sicslowpan.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(uip-packetqueue)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(uip-debug.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(uip-udp-packet.)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(tcpip.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(rpl-dag.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(rpl-timers.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(rpl-ext-header.)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(rpl.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(rpl-mrhof.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(queuebuf.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(nbr-table.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(packetbuf.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(netstack.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(linkaddr.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(nullrdc.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(framer-802154.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(csma.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(frame802154.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(mac.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(framer.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(nullsec.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(watchdog.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(rimestats.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(stimer.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(uip-icmp6.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(rpl-icmp6.o)
+ .comment       0x0000000000000035       0x36 obj_cooja/mtype1.a(mac-sequence.o)
+ .comment       0x0000000000000035       0x36 /usr/lib/gcc/i686-linux-gnu/5/crtendS.o
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000      0x958
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x20 edge-camera.co
+ .debug_aranges
+                0x0000000000000020       0x20 obj_cooja/mtype1.o
+ .debug_aranges
+                0x0000000000000040       0x20 obj_cooja/gesture.o
+ .debug_aranges
+                0x0000000000000060       0x20 obj_cooja/gesture-data.o
+ .debug_aranges
+                0x0000000000000080       0x20 obj_cooja/light-model.o
+ .debug_aranges
+                0x00000000000000a0       0x20 obj_cooja/command-protocol.o
+ .debug_aranges
+                0x00000000000000c0       0x20 obj_cooja/btl-network.o
+ .debug_aranges
+                0x00000000000000e0       0x20 obj_cooja/finger-stream.o
+ .debug_aranges
+                0x0000000000000100       0x20 obj_cooja/mtype1.a(er-coap.o)
+ .debug_aranges
+                0x0000000000000120       0x20 obj_cooja/mtype1.a(er-coap-engine.)
+ .debug_aranges
+                0x0000000000000140       0x20 obj_cooja/mtype1.a(er-coap-transac)
+ .debug_aranges
+                0x0000000000000160       0x20 obj_cooja/mtype1.a(er-coap-observe)
+ .debug_aranges
+                0x0000000000000180       0x20 obj_cooja/mtype1.a(er-coap-res-wel)
+ .debug_aranges
+                0x00000000000001a0       0x20 obj_cooja/mtype1.a(rest-engine.o)
+ .debug_aranges
+                0x00000000000001c0       0x20 obj_cooja/mtype1.a(simEnvChange.o)
+ .debug_aranges
+                0x00000000000001e0       0x20 obj_cooja/mtype1.a(cooja_mt.o)
+ .debug_aranges
+                0x0000000000000200       0x20 obj_cooja/mtype1.a(cooja_mtarch.o)
+ .debug_aranges
+                0x0000000000000220       0x20 obj_cooja/mtype1.a(rtimer-arch.o)
+ .debug_aranges
+                0x0000000000000240       0x20 obj_cooja/mtype1.a(beep.o)
+ .debug_aranges
+                0x0000000000000260       0x20 obj_cooja/mtype1.a(button-sensor.o)
+ .debug_aranges
+                0x0000000000000280       0x20 obj_cooja/mtype1.a(leds-arch.o)
+ .debug_aranges
+                0x00000000000002a0       0x20 obj_cooja/mtype1.a(moteid.o)
+ .debug_aranges
+                0x00000000000002c0       0x20 obj_cooja/mtype1.a(pir-sensor.o)
+ .debug_aranges
+                0x00000000000002e0       0x20 obj_cooja/mtype1.a(rs232.o)
+ .debug_aranges
+                0x0000000000000300       0x20 obj_cooja/mtype1.a(vib-sensor.o)
+ .debug_aranges
+                0x0000000000000320       0x20 obj_cooja/mtype1.a(clock.o)
+ .debug_aranges
+                0x0000000000000340       0x20 obj_cooja/mtype1.a(log.o)
+ .debug_aranges
+                0x0000000000000360       0x20 obj_cooja/mtype1.a(cfs-cooja.o)
+ .debug_aranges
+                0x0000000000000380       0x20 obj_cooja/mtype1.a(cooja-radio.o)
+ .debug_aranges
+                0x00000000000003a0       0x20 obj_cooja/mtype1.a(eeprom.o)
+ .debug_aranges
+                0x00000000000003c0       0x20 obj_cooja/mtype1.a(random.o)
+ .debug_aranges
+                0x00000000000003e0       0x20 obj_cooja/mtype1.a(sensors.o)
+ .debug_aranges
+                0x0000000000000400       0x20 obj_cooja/mtype1.a(autostart.o)
+ .debug_aranges
+                0x0000000000000420       0x20 obj_cooja/mtype1.a(ctimer.o)
+ .debug_aranges
+                0x0000000000000440       0x20 obj_cooja/mtype1.a(etimer.o)
+ .debug_aranges
+                0x0000000000000460       0x20 obj_cooja/mtype1.a(process.o)
+ .debug_aranges
+                0x0000000000000480       0x20 obj_cooja/mtype1.a(rtimer.o)
+ .debug_aranges
+                0x00000000000004a0       0x20 obj_cooja/mtype1.a(timer.o)
+ .debug_aranges
+                0x00000000000004c0       0x20 obj_cooja/mtype1.a(serial-line.o)
+ .debug_aranges
+                0x00000000000004e0       0x20 obj_cooja/mtype1.a(ringbuf.o)
+ .debug_aranges
+                0x0000000000000500       0x20 obj_cooja/mtype1.a(list.o)
+ .debug_aranges
+                0x0000000000000520       0x20 obj_cooja/mtype1.a(memb.o)
+ .debug_aranges
+                0x0000000000000540       0x20 obj_cooja/mtype1.a(uip-ds6.o)
+ .debug_aranges
+                0x0000000000000560       0x20 obj_cooja/mtype1.a(uip-ds6-route.o)
+ .debug_aranges
+                0x0000000000000580       0x20 obj_cooja/mtype1.a(uip6.o)
+ .debug_aranges
+                0x00000000000005a0       0x20 obj_cooja/mtype1.a(uip-ds6-nbr.o)
+ .debug_aranges
+                0x00000000000005c0       0x20 obj_cooja/mtype1.a(uip-nd6.o)
+ .debug_aranges
+                0x00000000000005e0       0x20 obj_cooja/mtype1.a(sicslowpan.o)
+ .debug_aranges
+                0x0000000000000600       0x20 obj_cooja/mtype1.a(uip-packetqueue)
+ .debug_aranges
+                0x0000000000000620       0x20 obj_cooja/mtype1.a(uip-debug.o)
+ .debug_aranges
+                0x0000000000000640       0x20 obj_cooja/mtype1.a(uip-udp-packet.)
+ .debug_aranges
+                0x0000000000000660       0x20 obj_cooja/mtype1.a(tcpip.o)
+ .debug_aranges
+                0x0000000000000680       0x20 obj_cooja/mtype1.a(rpl-dag.o)
+ .debug_aranges
+                0x00000000000006a0       0x20 obj_cooja/mtype1.a(rpl-timers.o)
+ .debug_aranges
+                0x00000000000006c0       0x20 obj_cooja/mtype1.a(rpl-ext-header.)
+ .debug_aranges
+                0x00000000000006e0       0x20 obj_cooja/mtype1.a(rpl.o)
+ .debug_aranges
+                0x0000000000000700       0x20 obj_cooja/mtype1.a(rpl-mrhof.o)
+ .debug_aranges
+                0x0000000000000720       0x20 obj_cooja/mtype1.a(queuebuf.o)
+ .debug_aranges
+                0x0000000000000740       0x20 obj_cooja/mtype1.a(nbr-table.o)
+ .debug_aranges
+                0x0000000000000760       0x20 obj_cooja/mtype1.a(packetbuf.o)
+ .debug_aranges
+                0x0000000000000780       0x20 obj_cooja/mtype1.a(netstack.o)
+ .debug_aranges
+                0x00000000000007a0       0x20 obj_cooja/mtype1.a(linkaddr.o)
+ .debug_aranges
+                0x00000000000007c0       0x20 obj_cooja/mtype1.a(nullrdc.o)
+ .debug_aranges
+                0x00000000000007e0       0x20 obj_cooja/mtype1.a(framer-802154.o)
+ .debug_aranges
+                0x0000000000000800       0x20 obj_cooja/mtype1.a(csma.o)
+ .debug_aranges
+                0x0000000000000820       0x20 obj_cooja/mtype1.a(frame802154.o)
+ .debug_aranges
+                0x0000000000000840       0x20 obj_cooja/mtype1.a(mac.o)
+ .debug_aranges
+                0x0000000000000860       0x20 obj_cooja/mtype1.a(framer.o)
+ .debug_aranges
+                0x0000000000000880       0x20 obj_cooja/mtype1.a(nullsec.o)
+ .debug_aranges
+                0x00000000000008a0       0x20 obj_cooja/mtype1.a(watchdog.o)
+ .debug_aranges
+                0x00000000000008c0       0x18 obj_cooja/mtype1.a(rimestats.o)
+ .debug_aranges
+                0x00000000000008d8       0x20 obj_cooja/mtype1.a(stimer.o)
+ .debug_aranges
+                0x00000000000008f8       0x20 obj_cooja/mtype1.a(uip-icmp6.o)
+ .debug_aranges
+                0x0000000000000918       0x20 obj_cooja/mtype1.a(rpl-icmp6.o)
+ .debug_aranges
+                0x0000000000000938       0x20 obj_cooja/mtype1.a(mac-sequence.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000    0x2054e
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x0000000000000000      0xde4 edge-camera.co
+ .debug_info    0x0000000000000de4     0x3718 obj_cooja/mtype1.o
+ .debug_info    0x00000000000044fc      0x328 obj_cooja/gesture.o
+ .debug_info    0x0000000000004824      0x20d obj_cooja/gesture-data.o
+ .debug_info    0x0000000000004a31      0x26e obj_cooja/light-model.o
+ .debug_info    0x0000000000004c9f      0x6b8 obj_cooja/command-protocol.o
+ .debug_info    0x0000000000005357      0x3a4 obj_cooja/btl-network.o
+ .debug_info    0x00000000000056fb      0x2f4 obj_cooja/finger-stream.o
+ .debug_info    0x00000000000059ef     0x1916 obj_cooja/mtype1.a(er-coap.o)
+ .debug_info    0x0000000000007305     0x141e obj_cooja/mtype1.a(er-coap-engine.)
+ .debug_info    0x0000000000008723      0x666 obj_cooja/mtype1.a(er-coap-transac)
+ .debug_info    0x0000000000008d89      0xf7a obj_cooja/mtype1.a(er-coap-observe)
+ .debug_info    0x0000000000009d03      0x6b3 obj_cooja/mtype1.a(er-coap-res-wel)
+ .debug_info    0x000000000000a3b6      0xb01 obj_cooja/mtype1.a(rest-engine.o)
+ .debug_info    0x000000000000aeb7      0x156 obj_cooja/mtype1.a(simEnvChange.o)
+ .debug_info    0x000000000000b00d      0x1de obj_cooja/mtype1.a(cooja_mt.o)
+ .debug_info    0x000000000000b1eb      0x2ea obj_cooja/mtype1.a(cooja_mtarch.o)
+ .debug_info    0x000000000000b4d5      0x19e obj_cooja/mtype1.a(rtimer-arch.o)
+ .debug_info    0x000000000000b673      0x1ef obj_cooja/mtype1.a(beep.o)
+ .debug_info    0x000000000000b862      0x253 obj_cooja/mtype1.a(button-sensor.o)
+ .debug_info    0x000000000000bab5      0x12e obj_cooja/mtype1.a(leds-arch.o)
+ .debug_info    0x000000000000bbe3      0x106 obj_cooja/mtype1.a(moteid.o)
+ .debug_info    0x000000000000bce9      0x212 obj_cooja/mtype1.a(pir-sensor.o)
+ .debug_info    0x000000000000befb      0x227 obj_cooja/mtype1.a(rs232.o)
+ .debug_info    0x000000000000c122      0x212 obj_cooja/mtype1.a(vib-sensor.o)
+ .debug_info    0x000000000000c334      0x14e obj_cooja/mtype1.a(clock.o)
+ .debug_info    0x000000000000c482      0x2b7 obj_cooja/mtype1.a(log.o)
+ .debug_info    0x000000000000c739      0x3d1 obj_cooja/mtype1.a(cfs-cooja.o)
+ .debug_info    0x000000000000cb0a      0xbb7 obj_cooja/mtype1.a(cooja-radio.o)
+ .debug_info    0x000000000000d6c1      0x214 obj_cooja/mtype1.a(eeprom.o)
+ .debug_info    0x000000000000d8d5       0xaf obj_cooja/mtype1.a(random.o)
+ .debug_info    0x000000000000d984      0x369 obj_cooja/mtype1.a(sensors.o)
+ .debug_info    0x000000000000dced      0x1a1 obj_cooja/mtype1.a(autostart.o)
+ .debug_info    0x000000000000de8e      0x414 obj_cooja/mtype1.a(ctimer.o)
+ .debug_info    0x000000000000e2a2      0x463 obj_cooja/mtype1.a(etimer.o)
+ .debug_info    0x000000000000e705      0x4b6 obj_cooja/mtype1.a(process.o)
+ .debug_info    0x000000000000ebbb      0x1ab obj_cooja/mtype1.a(rtimer.o)
+ .debug_info    0x000000000000ed66      0x168 obj_cooja/mtype1.a(timer.o)
+ .debug_info    0x000000000000eece      0x2d6 obj_cooja/mtype1.a(serial-line.o)
+ .debug_info    0x000000000000f1a4      0x1a6 obj_cooja/mtype1.a(ringbuf.o)
+ .debug_info    0x000000000000f34a      0x2e9 obj_cooja/mtype1.a(list.o)
+ .debug_info    0x000000000000f633      0x1d3 obj_cooja/mtype1.a(memb.o)
+ .debug_info    0x000000000000f806      0xa48 obj_cooja/mtype1.a(uip-ds6.o)
+ .debug_info    0x000000000001024e      0xcc6 obj_cooja/mtype1.a(uip-ds6-route.o)
+ .debug_info    0x0000000000010f14      0xbc6 obj_cooja/mtype1.a(uip6.o)
+ .debug_info    0x0000000000011ada      0xabe obj_cooja/mtype1.a(uip-ds6-nbr.o)
+ .debug_info    0x0000000000012598      0x9d0 obj_cooja/mtype1.a(uip-nd6.o)
+ .debug_info    0x0000000000012f68      0xe57 obj_cooja/mtype1.a(sicslowpan.o)
+ .debug_info    0x0000000000013dbf      0x46c obj_cooja/mtype1.a(uip-packetqueue)
+ .debug_info    0x000000000001422b      0x1b1 obj_cooja/mtype1.a(uip-debug.o)
+ .debug_info    0x00000000000143dc      0x375 obj_cooja/mtype1.a(uip-udp-packet.)
+ .debug_info    0x0000000000014751     0x1235 obj_cooja/mtype1.a(tcpip.o)
+ .debug_info    0x0000000000015986     0x186a obj_cooja/mtype1.a(rpl-dag.o)
+ .debug_info    0x00000000000171f0      0xb16 obj_cooja/mtype1.a(rpl-timers.o)
+ .debug_info    0x0000000000017d06      0xd62 obj_cooja/mtype1.a(rpl-ext-header.)
+ .debug_info    0x0000000000018a68      0xc7b obj_cooja/mtype1.a(rpl.o)
+ .debug_info    0x00000000000196e3      0xaaf obj_cooja/mtype1.a(rpl-mrhof.o)
+ .debug_info    0x000000000001a192      0x58a obj_cooja/mtype1.a(queuebuf.o)
+ .debug_info    0x000000000001a71c      0x80a obj_cooja/mtype1.a(nbr-table.o)
+ .debug_info    0x000000000001af26      0x501 obj_cooja/mtype1.a(packetbuf.o)
+ .debug_info    0x000000000001b427      0x468 obj_cooja/mtype1.a(netstack.o)
+ .debug_info    0x000000000001b88f      0x161 obj_cooja/mtype1.a(linkaddr.o)
+ .debug_info    0x000000000001b9f0      0xc25 obj_cooja/mtype1.a(nullrdc.o)
+ .debug_info    0x000000000001c615      0x643 obj_cooja/mtype1.a(framer-802154.o)
+ .debug_info    0x000000000001cc58      0xaf2 obj_cooja/mtype1.a(csma.o)
+ .debug_info    0x000000000001d74a      0x49c obj_cooja/mtype1.a(frame802154.o)
+ .debug_info    0x000000000001dbe6      0x119 obj_cooja/mtype1.a(mac.o)
+ .debug_info    0x000000000001dcff      0x288 obj_cooja/mtype1.a(framer.o)
+ .debug_info    0x000000000001df87      0x433 obj_cooja/mtype1.a(nullsec.o)
+ .debug_info    0x000000000001e3ba       0x77 obj_cooja/mtype1.a(watchdog.o)
+ .debug_info    0x000000000001e431      0x115 obj_cooja/mtype1.a(rimestats.o)
+ .debug_info    0x000000000001e546      0x175 obj_cooja/mtype1.a(stimer.o)
+ .debug_info    0x000000000001e6bb      0x782 obj_cooja/mtype1.a(uip-icmp6.o)
+ .debug_info    0x000000000001ee3d     0x146d obj_cooja/mtype1.a(rpl-icmp6.o)
+ .debug_info    0x00000000000202aa      0x2a4 obj_cooja/mtype1.a(mac-sequence.o)
+
+.debug_abbrev   0x0000000000000000     0x7b28
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000      0x1ee edge-camera.co
+ .debug_abbrev  0x00000000000001ee      0x2c0 obj_cooja/mtype1.o
+ .debug_abbrev  0x00000000000004ae      0x106 obj_cooja/gesture.o
+ .debug_abbrev  0x00000000000005b4       0xf6 obj_cooja/gesture-data.o
+ .debug_abbrev  0x00000000000006aa      0x133 obj_cooja/light-model.o
+ .debug_abbrev  0x00000000000007dd      0x14d obj_cooja/command-protocol.o
+ .debug_abbrev  0x000000000000092a      0x14e obj_cooja/btl-network.o
+ .debug_abbrev  0x0000000000000a78      0x103 obj_cooja/finger-stream.o
+ .debug_abbrev  0x0000000000000b7b      0x2a4 obj_cooja/mtype1.a(er-coap.o)
+ .debug_abbrev  0x0000000000000e1f      0x2eb obj_cooja/mtype1.a(er-coap-engine.)
+ .debug_abbrev  0x000000000000110a      0x1fa obj_cooja/mtype1.a(er-coap-transac)
+ .debug_abbrev  0x0000000000001304      0x215 obj_cooja/mtype1.a(er-coap-observe)
+ .debug_abbrev  0x0000000000001519      0x19d obj_cooja/mtype1.a(er-coap-res-wel)
+ .debug_abbrev  0x00000000000016b6      0x220 obj_cooja/mtype1.a(rest-engine.o)
+ .debug_abbrev  0x00000000000018d6       0xc1 obj_cooja/mtype1.a(simEnvChange.o)
+ .debug_abbrev  0x0000000000001997       0xe4 obj_cooja/mtype1.a(cooja_mt.o)
+ .debug_abbrev  0x0000000000001a7b      0x145 obj_cooja/mtype1.a(cooja_mtarch.o)
+ .debug_abbrev  0x0000000000001bc0       0xf8 obj_cooja/mtype1.a(rtimer-arch.o)
+ .debug_abbrev  0x0000000000001cb8       0xe1 obj_cooja/mtype1.a(beep.o)
+ .debug_abbrev  0x0000000000001d99      0x11a obj_cooja/mtype1.a(button-sensor.o)
+ .debug_abbrev  0x0000000000001eb3       0xdf obj_cooja/mtype1.a(leds-arch.o)
+ .debug_abbrev  0x0000000000001f92       0x9a obj_cooja/mtype1.a(moteid.o)
+ .debug_abbrev  0x000000000000202c       0xe4 obj_cooja/mtype1.a(pir-sensor.o)
+ .debug_abbrev  0x0000000000002110      0x15e obj_cooja/mtype1.a(rs232.o)
+ .debug_abbrev  0x000000000000226e       0xe4 obj_cooja/mtype1.a(vib-sensor.o)
+ .debug_abbrev  0x0000000000002352       0xec obj_cooja/mtype1.a(clock.o)
+ .debug_abbrev  0x000000000000243e      0x13f obj_cooja/mtype1.a(log.o)
+ .debug_abbrev  0x000000000000257d      0x156 obj_cooja/mtype1.a(cfs-cooja.o)
+ .debug_abbrev  0x00000000000026d3      0x2d8 obj_cooja/mtype1.a(cooja-radio.o)
+ .debug_abbrev  0x00000000000029ab      0x11b obj_cooja/mtype1.a(eeprom.o)
+ .debug_abbrev  0x0000000000002ac6       0x6b obj_cooja/mtype1.a(random.o)
+ .debug_abbrev  0x0000000000002b31      0x1c0 obj_cooja/mtype1.a(sensors.o)
+ .debug_abbrev  0x0000000000002cf1       0xf9 obj_cooja/mtype1.a(autostart.o)
+ .debug_abbrev  0x0000000000002dea      0x19f obj_cooja/mtype1.a(ctimer.o)
+ .debug_abbrev  0x0000000000002f89      0x1f6 obj_cooja/mtype1.a(etimer.o)
+ .debug_abbrev  0x000000000000317f      0x242 obj_cooja/mtype1.a(process.o)
+ .debug_abbrev  0x00000000000033c1      0x124 obj_cooja/mtype1.a(rtimer.o)
+ .debug_abbrev  0x00000000000034e5       0xf3 obj_cooja/mtype1.a(timer.o)
+ .debug_abbrev  0x00000000000035d8      0x195 obj_cooja/mtype1.a(serial-line.o)
+ .debug_abbrev  0x000000000000376d       0xd9 obj_cooja/mtype1.a(ringbuf.o)
+ .debug_abbrev  0x0000000000003846      0x143 obj_cooja/mtype1.a(list.o)
+ .debug_abbrev  0x0000000000003989       0xe2 obj_cooja/mtype1.a(memb.o)
+ .debug_abbrev  0x0000000000003a6b      0x22b obj_cooja/mtype1.a(uip-ds6.o)
+ .debug_abbrev  0x0000000000003c96      0x2d4 obj_cooja/mtype1.a(uip-ds6-route.o)
+ .debug_abbrev  0x0000000000003f6a      0x29b obj_cooja/mtype1.a(uip6.o)
+ .debug_abbrev  0x0000000000004205      0x2b5 obj_cooja/mtype1.a(uip-ds6-nbr.o)
+ .debug_abbrev  0x00000000000044ba      0x24e obj_cooja/mtype1.a(uip-nd6.o)
+ .debug_abbrev  0x0000000000004708      0x2c7 obj_cooja/mtype1.a(sicslowpan.o)
+ .debug_abbrev  0x00000000000049cf      0x1d2 obj_cooja/mtype1.a(uip-packetqueue)
+ .debug_abbrev  0x0000000000004ba1       0xc9 obj_cooja/mtype1.a(uip-debug.o)
+ .debug_abbrev  0x0000000000004c6a      0x193 obj_cooja/mtype1.a(uip-udp-packet.)
+ .debug_abbrev  0x0000000000004dfd      0x338 obj_cooja/mtype1.a(tcpip.o)
+ .debug_abbrev  0x0000000000005135      0x371 obj_cooja/mtype1.a(rpl-dag.o)
+ .debug_abbrev  0x00000000000054a6      0x267 obj_cooja/mtype1.a(rpl-timers.o)
+ .debug_abbrev  0x000000000000570d      0x26c obj_cooja/mtype1.a(rpl-ext-header.)
+ .debug_abbrev  0x0000000000005979      0x25c obj_cooja/mtype1.a(rpl.o)
+ .debug_abbrev  0x0000000000005bd5      0x204 obj_cooja/mtype1.a(rpl-mrhof.o)
+ .debug_abbrev  0x0000000000005dd9      0x1f4 obj_cooja/mtype1.a(queuebuf.o)
+ .debug_abbrev  0x0000000000005fcd      0x1e0 obj_cooja/mtype1.a(nbr-table.o)
+ .debug_abbrev  0x00000000000061ad      0x240 obj_cooja/mtype1.a(packetbuf.o)
+ .debug_abbrev  0x00000000000063ed      0x102 obj_cooja/mtype1.a(netstack.o)
+ .debug_abbrev  0x00000000000064ef       0xf0 obj_cooja/mtype1.a(linkaddr.o)
+ .debug_abbrev  0x00000000000065df      0x2fc obj_cooja/mtype1.a(nullrdc.o)
+ .debug_abbrev  0x00000000000068db      0x209 obj_cooja/mtype1.a(framer-802154.o)
+ .debug_abbrev  0x0000000000006ae4      0x2cd obj_cooja/mtype1.a(csma.o)
+ .debug_abbrev  0x0000000000006db1      0x180 obj_cooja/mtype1.a(frame802154.o)
+ .debug_abbrev  0x0000000000006f31       0xa3 obj_cooja/mtype1.a(mac.o)
+ .debug_abbrev  0x0000000000006fd4      0x142 obj_cooja/mtype1.a(framer.o)
+ .debug_abbrev  0x0000000000007116      0x1f6 obj_cooja/mtype1.a(nullsec.o)
+ .debug_abbrev  0x000000000000730c       0x2a obj_cooja/mtype1.a(watchdog.o)
+ .debug_abbrev  0x0000000000007336       0x57 obj_cooja/mtype1.a(rimestats.o)
+ .debug_abbrev  0x000000000000738d       0xd7 obj_cooja/mtype1.a(stimer.o)
+ .debug_abbrev  0x0000000000007464      0x243 obj_cooja/mtype1.a(uip-icmp6.o)
+ .debug_abbrev  0x00000000000076a7      0x30d obj_cooja/mtype1.a(rpl-icmp6.o)
+ .debug_abbrev  0x00000000000079b4      0x174 obj_cooja/mtype1.a(mac-sequence.o)
+
+.debug_line     0x0000000000000000     0x99bd
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x0000000000000000      0x4c4 edge-camera.co
+ .debug_line    0x00000000000004c4      0x4f0 obj_cooja/mtype1.o
+ .debug_line    0x00000000000009b4      0x1e0 obj_cooja/gesture.o
+ .debug_line    0x0000000000000b94      0x130 obj_cooja/gesture-data.o
+ .debug_line    0x0000000000000cc4      0x113 obj_cooja/light-model.o
+ .debug_line    0x0000000000000dd7      0x3b8 obj_cooja/command-protocol.o
+ .debug_line    0x000000000000118f      0x168 obj_cooja/btl-network.o
+ .debug_line    0x00000000000012f7      0x20c obj_cooja/finger-stream.o
+ .debug_line    0x0000000000001503      0x5a3 obj_cooja/mtype1.a(er-coap.o)
+ .debug_line    0x0000000000001aa6      0x3d0 obj_cooja/mtype1.a(er-coap-engine.)
+ .debug_line    0x0000000000001e76      0x280 obj_cooja/mtype1.a(er-coap-transac)
+ .debug_line    0x00000000000020f6      0x362 obj_cooja/mtype1.a(er-coap-observe)
+ .debug_line    0x0000000000002458      0x2d3 obj_cooja/mtype1.a(er-coap-res-wel)
+ .debug_line    0x000000000000272b      0x25e obj_cooja/mtype1.a(rest-engine.o)
+ .debug_line    0x0000000000002989       0xfb obj_cooja/mtype1.a(simEnvChange.o)
+ .debug_line    0x0000000000002a84       0xee obj_cooja/mtype1.a(cooja_mt.o)
+ .debug_line    0x0000000000002b72      0x123 obj_cooja/mtype1.a(cooja_mtarch.o)
+ .debug_line    0x0000000000002c95       0xf4 obj_cooja/mtype1.a(rtimer-arch.o)
+ .debug_line    0x0000000000002d89       0xea obj_cooja/mtype1.a(beep.o)
+ .debug_line    0x0000000000002e73      0x176 obj_cooja/mtype1.a(button-sensor.o)
+ .debug_line    0x0000000000002fe9       0xa8 obj_cooja/mtype1.a(leds-arch.o)
+ .debug_line    0x0000000000003091       0x9f obj_cooja/mtype1.a(moteid.o)
+ .debug_line    0x0000000000003130       0xe6 obj_cooja/mtype1.a(pir-sensor.o)
+ .debug_line    0x0000000000003216       0xdf obj_cooja/mtype1.a(rs232.o)
+ .debug_line    0x00000000000032f5       0xe6 obj_cooja/mtype1.a(vib-sensor.o)
+ .debug_line    0x00000000000033db       0xdb obj_cooja/mtype1.a(clock.o)
+ .debug_line    0x00000000000034b6      0x129 obj_cooja/mtype1.a(log.o)
+ .debug_line    0x00000000000035df      0x126 obj_cooja/mtype1.a(cfs-cooja.o)
+ .debug_line    0x0000000000003705      0x2c3 obj_cooja/mtype1.a(cooja-radio.o)
+ .debug_line    0x00000000000039c8       0xf3 obj_cooja/mtype1.a(eeprom.o)
+ .debug_line    0x0000000000003abb       0x59 obj_cooja/mtype1.a(random.o)
+ .debug_line    0x0000000000003b14      0x158 obj_cooja/mtype1.a(sensors.o)
+ .debug_line    0x0000000000003c6c       0xc4 obj_cooja/mtype1.a(autostart.o)
+ .debug_line    0x0000000000003d30      0x1b1 obj_cooja/mtype1.a(ctimer.o)
+ .debug_line    0x0000000000003ee1      0x1c8 obj_cooja/mtype1.a(etimer.o)
+ .debug_line    0x00000000000040a9      0x1b0 obj_cooja/mtype1.a(process.o)
+ .debug_line    0x0000000000004259       0xd1 obj_cooja/mtype1.a(rtimer.o)
+ .debug_line    0x000000000000432a       0xce obj_cooja/mtype1.a(timer.o)
+ .debug_line    0x00000000000043f8      0x141 obj_cooja/mtype1.a(serial-line.o)
+ .debug_line    0x0000000000004539       0xc0 obj_cooja/mtype1.a(ringbuf.o)
+ .debug_line    0x00000000000045f9      0x12a obj_cooja/mtype1.a(list.o)
+ .debug_line    0x0000000000004723       0xec obj_cooja/mtype1.a(memb.o)
+ .debug_line    0x000000000000480f      0x366 obj_cooja/mtype1.a(uip-ds6.o)
+ .debug_line    0x0000000000004b75      0x392 obj_cooja/mtype1.a(uip-ds6-route.o)
+ .debug_line    0x0000000000004f07      0x49b obj_cooja/mtype1.a(uip6.o)
+ .debug_line    0x00000000000053a2      0x313 obj_cooja/mtype1.a(uip-ds6-nbr.o)
+ .debug_line    0x00000000000056b5      0x3f6 obj_cooja/mtype1.a(uip-nd6.o)
+ .debug_line    0x0000000000005aab      0x763 obj_cooja/mtype1.a(sicslowpan.o)
+ .debug_line    0x000000000000620e      0x1b6 obj_cooja/mtype1.a(uip-packetqueue)
+ .debug_line    0x00000000000063c4       0xe1 obj_cooja/mtype1.a(uip-debug.o)
+ .debug_line    0x00000000000064a5      0x10b obj_cooja/mtype1.a(uip-udp-packet.)
+ .debug_line    0x00000000000065b0      0x39e obj_cooja/mtype1.a(tcpip.o)
+ .debug_line    0x000000000000694e      0x7cc obj_cooja/mtype1.a(rpl-dag.o)
+ .debug_line    0x000000000000711a      0x2e3 obj_cooja/mtype1.a(rpl-timers.o)
+ .debug_line    0x00000000000073fd      0x344 obj_cooja/mtype1.a(rpl-ext-header.)
+ .debug_line    0x0000000000007741      0x2dd obj_cooja/mtype1.a(rpl.o)
+ .debug_line    0x0000000000007a1e      0x29b obj_cooja/mtype1.a(rpl-mrhof.o)
+ .debug_line    0x0000000000007cb9      0x12c obj_cooja/mtype1.a(queuebuf.o)
+ .debug_line    0x0000000000007de5      0x24e obj_cooja/mtype1.a(nbr-table.o)
+ .debug_line    0x0000000000008033      0x15f obj_cooja/mtype1.a(packetbuf.o)
+ .debug_line    0x0000000000008192      0x116 obj_cooja/mtype1.a(netstack.o)
+ .debug_line    0x00000000000082a8       0x8b obj_cooja/mtype1.a(linkaddr.o)
+ .debug_line    0x0000000000008333      0x2cb obj_cooja/mtype1.a(nullrdc.o)
+ .debug_line    0x00000000000085fe      0x199 obj_cooja/mtype1.a(framer-802154.o)
+ .debug_line    0x0000000000008797      0x2e1 obj_cooja/mtype1.a(csma.o)
+ .debug_line    0x0000000000008a78      0x1d6 obj_cooja/mtype1.a(frame802154.o)
+ .debug_line    0x0000000000008c4e       0x8c obj_cooja/mtype1.a(mac.o)
+ .debug_line    0x0000000000008cda      0x127 obj_cooja/mtype1.a(framer.o)
+ .debug_line    0x0000000000008e01      0x132 obj_cooja/mtype1.a(nullsec.o)
+ .debug_line    0x0000000000008f33       0x69 obj_cooja/mtype1.a(watchdog.o)
+ .debug_line    0x0000000000008f9c       0x7f obj_cooja/mtype1.a(rimestats.o)
+ .debug_line    0x000000000000901b       0x9f obj_cooja/mtype1.a(stimer.o)
+ .debug_line    0x00000000000090ba      0x288 obj_cooja/mtype1.a(uip-icmp6.o)
+ .debug_line    0x0000000000009342      0x576 obj_cooja/mtype1.a(rpl-icmp6.o)
+ .debug_line    0x00000000000098b8      0x105 obj_cooja/mtype1.a(mac-sequence.o)
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x0000000000000000     0x8120
+ *(.debug_str)
+ .debug_str     0x0000000000000000      0xb40 edge-camera.co
+                                        0xd53 (size before relaxing)
+ .debug_str     0x0000000000000b40     0x182c obj_cooja/mtype1.o
+                                       0x1b13 (size before relaxing)
+ .debug_str     0x000000000000236c      0x16c obj_cooja/gesture.o
+                                        0x2bf (size before relaxing)
+ .debug_str     0x00000000000024d8       0x50 obj_cooja/gesture-data.o
+                                        0x1ad (size before relaxing)
+ .debug_str     0x0000000000002528       0xd3 obj_cooja/light-model.o
+                                        0x22a (size before relaxing)
+ .debug_str     0x00000000000025fb       0xcf obj_cooja/command-protocol.o
+                                        0x322 (size before relaxing)
+ .debug_str     0x00000000000026ca       0xd7 obj_cooja/btl-network.o
+                                        0x335 (size before relaxing)
+ .debug_str     0x00000000000027a1       0x59 obj_cooja/finger-stream.o
+                                        0x254 (size before relaxing)
+ .debug_str     0x00000000000027fa      0x660 obj_cooja/mtype1.a(er-coap.o)
+                                       0x102d (size before relaxing)
+ .debug_str     0x0000000000002e5a      0x5b5 obj_cooja/mtype1.a(er-coap-engine.)
+                                       0x11d6 (size before relaxing)
+ .debug_str     0x000000000000340f      0x177 obj_cooja/mtype1.a(er-coap-transac)
+                                        0x602 (size before relaxing)
+ .debug_str     0x0000000000003586      0x1b2 obj_cooja/mtype1.a(er-coap-observe)
+                                        0xe16 (size before relaxing)
+ .debug_str     0x0000000000003738       0x7e obj_cooja/mtype1.a(er-coap-res-wel)
+                                        0x942 (size before relaxing)
+ .debug_str     0x00000000000037b6      0x146 obj_cooja/mtype1.a(rest-engine.o)
+                                        0x9a0 (size before relaxing)
+ .debug_str     0x00000000000038fc       0x35 obj_cooja/mtype1.a(simEnvChange.o)
+                                        0x1c4 (size before relaxing)
+ .debug_str     0x0000000000003931       0x92 obj_cooja/mtype1.a(cooja_mt.o)
+                                        0x1f7 (size before relaxing)
+ .debug_str     0x00000000000039c3      0x102 obj_cooja/mtype1.a(cooja_mtarch.o)
+                                        0x280 (size before relaxing)
+ .debug_str     0x0000000000003ac5       0xed obj_cooja/mtype1.a(rtimer-arch.o)
+                                        0x241 (size before relaxing)
+ .debug_str     0x0000000000003bb2       0xcb obj_cooja/mtype1.a(beep.o)
+                                        0x20b (size before relaxing)
+ .debug_str     0x0000000000003c7d       0x77 obj_cooja/mtype1.a(button-sensor.o)
+                                        0x23b (size before relaxing)
+ .debug_str     0x0000000000003cf4       0x6f obj_cooja/mtype1.a(leds-arch.o)
+                                        0x1d6 (size before relaxing)
+ .debug_str     0x0000000000003d63       0x4e obj_cooja/mtype1.a(moteid.o)
+                                        0x1c1 (size before relaxing)
+ .debug_str     0x0000000000003db1       0x5c obj_cooja/mtype1.a(pir-sensor.o)
+                                        0x1f8 (size before relaxing)
+ .debug_str     0x0000000000003e0d       0xd4 obj_cooja/mtype1.a(rs232.o)
+                                        0x261 (size before relaxing)
+ .debug_str     0x0000000000003ee1       0x5c obj_cooja/mtype1.a(vib-sensor.o)
+                                        0x1f8 (size before relaxing)
+ .debug_str     0x0000000000003f3d       0x69 obj_cooja/mtype1.a(clock.o)
+                                        0x1ed (size before relaxing)
+ .debug_str     0x0000000000003fa6       0xcc obj_cooja/mtype1.a(log.o)
+                                        0x27b (size before relaxing)
+ .debug_str     0x0000000000004072      0x119 obj_cooja/mtype1.a(cfs-cooja.o)
+                                        0x299 (size before relaxing)
+ .debug_str     0x000000000000418b      0x557 obj_cooja/mtype1.a(cooja-radio.o)
+                                        0x8b4 (size before relaxing)
+ .debug_str     0x00000000000046e2       0xa7 obj_cooja/mtype1.a(eeprom.o)
+                                        0x257 (size before relaxing)
+ .debug_str     0x0000000000004789       0x3d obj_cooja/mtype1.a(random.o)
+                                        0x136 (size before relaxing)
+ .debug_str     0x00000000000047c6       0xa8 obj_cooja/mtype1.a(sensors.o)
+                                        0x266 (size before relaxing)
+ .debug_str     0x000000000000486e       0x47 obj_cooja/mtype1.a(autostart.o)
+                                        0x189 (size before relaxing)
+ .debug_str     0x00000000000048b5       0xcd obj_cooja/mtype1.a(ctimer.o)
+                                        0x272 (size before relaxing)
+ .debug_str     0x0000000000004982      0x140 obj_cooja/mtype1.a(etimer.o)
+                                        0x2de (size before relaxing)
+ .debug_str     0x0000000000004ac2      0x163 obj_cooja/mtype1.a(process.o)
+                                        0x2c8 (size before relaxing)
+ .debug_str     0x0000000000004c25       0xa5 obj_cooja/mtype1.a(rtimer.o)
+                                        0x1cb (size before relaxing)
+ .debug_str     0x0000000000004cca       0x24 obj_cooja/mtype1.a(timer.o)
+                                        0x173 (size before relaxing)
+ .debug_str     0x0000000000004cee       0xa7 obj_cooja/mtype1.a(serial-line.o)
+                                        0x251 (size before relaxing)
+ .debug_str     0x0000000000004d95       0x69 obj_cooja/mtype1.a(ringbuf.o)
+                                        0x186 (size before relaxing)
+ .debug_str     0x0000000000004dfe       0xb5 obj_cooja/mtype1.a(list.o)
+                                        0x132 (size before relaxing)
+ .debug_str     0x0000000000004eb3       0x69 obj_cooja/mtype1.a(memb.o)
+                                        0x16d (size before relaxing)
+ .debug_str     0x0000000000004f1c      0x316 obj_cooja/mtype1.a(uip-ds6.o)
+                                        0x653 (size before relaxing)
+ .debug_str     0x0000000000005232      0x520 obj_cooja/mtype1.a(uip-ds6-route.o)
+                                        0x811 (size before relaxing)
+ .debug_str     0x0000000000005752      0x274 obj_cooja/mtype1.a(uip6.o)
+                                        0x69c (size before relaxing)
+ .debug_str     0x00000000000059c6      0x1c8 obj_cooja/mtype1.a(uip-ds6-nbr.o)
+                                        0x84e (size before relaxing)
+ .debug_str     0x0000000000005b8e      0x157 obj_cooja/mtype1.a(uip-nd6.o)
+                                        0x5f7 (size before relaxing)
+ .debug_str     0x0000000000005ce5      0x446 obj_cooja/mtype1.a(sicslowpan.o)
+                                        0x9f9 (size before relaxing)
+ .debug_str     0x000000000000612b      0x101 obj_cooja/mtype1.a(uip-packetqueue)
+                                        0x310 (size before relaxing)
+ .debug_str     0x000000000000622c       0x59 obj_cooja/mtype1.a(uip-debug.o)
+                                        0x19f (size before relaxing)
+ .debug_str     0x0000000000006285       0x78 obj_cooja/mtype1.a(uip-udp-packet.)
+                                        0x262 (size before relaxing)
+ .debug_str     0x00000000000062fd      0x373 obj_cooja/mtype1.a(tcpip.o)
+                                        0xaa0 (size before relaxing)
+ .debug_str     0x0000000000006670      0x4cd obj_cooja/mtype1.a(rpl-dag.o)
+                                        0xb5f (size before relaxing)
+ .debug_str     0x0000000000006b3d      0x1b4 obj_cooja/mtype1.a(rpl-timers.o)
+                                        0x721 (size before relaxing)
+ .debug_str     0x0000000000006cf1      0x115 obj_cooja/mtype1.a(rpl-ext-header.)
+                                        0x99e (size before relaxing)
+ .debug_str     0x0000000000006e06       0xf2 obj_cooja/mtype1.a(rpl.o)
+                                        0x7e3 (size before relaxing)
+ .debug_str     0x0000000000006ef8       0xb2 obj_cooja/mtype1.a(rpl-mrhof.o)
+                                        0x6af (size before relaxing)
+ .debug_str     0x0000000000006faa      0x1ac obj_cooja/mtype1.a(queuebuf.o)
+                                        0x51b (size before relaxing)
+ .debug_str     0x0000000000007156      0x259 obj_cooja/mtype1.a(nbr-table.o)
+                                        0x41d (size before relaxing)
+ .debug_str     0x00000000000073af      0x1bc obj_cooja/mtype1.a(packetbuf.o)
+                                        0x54f (size before relaxing)
+ .debug_str     0x000000000000756b       0x35 obj_cooja/mtype1.a(netstack.o)
+                                        0x2f7 (size before relaxing)
+ .debug_str     0x00000000000075a0       0x5f obj_cooja/mtype1.a(linkaddr.o)
+                                        0x18a (size before relaxing)
+ .debug_str     0x00000000000075ff      0x207 obj_cooja/mtype1.a(nullrdc.o)
+                                        0x914 (size before relaxing)
+ .debug_str     0x0000000000007806       0x91 obj_cooja/mtype1.a(framer-802154.o)
+                                        0x5ef (size before relaxing)
+ .debug_str     0x0000000000007897      0x204 obj_cooja/mtype1.a(csma.o)
+                                        0x79a (size before relaxing)
+ .debug_str     0x0000000000007a9b       0xbf obj_cooja/mtype1.a(frame802154.o)
+                                        0x387 (size before relaxing)
+ .debug_str     0x0000000000007b5a       0x3d obj_cooja/mtype1.a(mac.o)
+                                        0x1aa (size before relaxing)
+ .debug_str     0x0000000000007b97       0x4c obj_cooja/mtype1.a(framer.o)
+                                        0x27a (size before relaxing)
+ .debug_str     0x0000000000007be3       0x3c obj_cooja/mtype1.a(nullsec.o)
+                                        0x468 (size before relaxing)
+ .debug_str     0x0000000000007c1f       0x7e obj_cooja/mtype1.a(watchdog.o)
+                                         0xe0 (size before relaxing)
+ .debug_str     0x0000000000007c9d       0x2d obj_cooja/mtype1.a(rimestats.o)
+                                        0x134 (size before relaxing)
+ .debug_str     0x0000000000007cca       0x7b obj_cooja/mtype1.a(stimer.o)
+                                        0x177 (size before relaxing)
+ .debug_str     0x0000000000007d45      0x203 obj_cooja/mtype1.a(uip-icmp6.o)
+                                        0x56a (size before relaxing)
+ .debug_str     0x0000000000007f48      0x163 obj_cooja/mtype1.a(rpl-icmp6.o)
+                                        0xc76 (size before relaxing)
+ .debug_str     0x00000000000080ab       0x75 obj_cooja/mtype1.a(mac-sequence.o)
+                                        0x3c7 (size before relaxing)
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges   0x0000000000000000      0x150
+ *(.debug_ranges)
+ .debug_ranges  0x0000000000000000       0x18 obj_cooja/mtype1.a(er-coap-engine.)
+ .debug_ranges  0x0000000000000018       0x18 obj_cooja/mtype1.a(etimer.o)
+ .debug_ranges  0x0000000000000030       0x18 obj_cooja/mtype1.a(serial-line.o)
+ .debug_ranges  0x0000000000000048       0x30 obj_cooja/mtype1.a(uip-nd6.o)
+ .debug_ranges  0x0000000000000078       0x48 obj_cooja/mtype1.a(sicslowpan.o)
+ .debug_ranges  0x00000000000000c0       0x30 obj_cooja/mtype1.a(nbr-table.o)
+ .debug_ranges  0x00000000000000f0       0x48 obj_cooja/mtype1.a(nullrdc.o)
+ .debug_ranges  0x0000000000000138       0x18 obj_cooja/mtype1.a(csma.o)
+
+.debug_macro
+ *(.debug_macro)
+
+.gnu.attributes
+ *(.gnu.attributes)
+
+/DISCARD/
+ *(.note.GNU-stack)
+ *(.gnu_debuglink)
+ *(.gnu.lto_*)
+OUTPUT(obj_cooja/mtype1.cooja elf32-i386)

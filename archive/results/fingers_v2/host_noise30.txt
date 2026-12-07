@@ -1,0 +1,8 @@
+HOST_ONLY,noise=30,n=600,correct=55,accuracy=0.0917
+CM,1,78,22,0,0,0,0,0
+CM,2,76,0,24,0,0,0,0
+CM,3,98,0,0,2,0,0,0
+CM,4,96,0,0,0,4,0,0
+CM,5,99,0,0,0,0,1,0
+CM,6,98,0,0,0,0,0,2
+CORE_ASSERTIONS_PASS (not a Cooja network test)
