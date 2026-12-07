@@ -1,0 +1,46 @@
+ INFO [main] (Cooja.java:1324) - > Starting Cooja
+ INFO [main] (Cooja.java:2865) - External tools default settings: /external_tools_linux_64.config
+ INFO [main] (Cooja.java:2895) - External tools user settings: /workspace/scratch/a02f8d86b589/work/flexible_camera/BTL_6LoWPAN_Gesture/tools/cooja-local.config
+ INFO [main] (Simulation.java:420) - Simulation random seed: 101
+ INFO [main] (CompileContiki.java:140) - > make btl-clean-objects TARGET=cooja CONTIKI=/workspace/scratch/a02f8d86b589/work/integration/runtime/contiki 
+ INFO [main] (CompileContiki.java:140) - > make rpl-root.cooja TARGET=cooja CONTIKI=/workspace/scratch/a02f8d86b589/work/integration/runtime/contiki BG_PPS=20 TEST_TRIALS=30 DATA_SEED=2026 NOISE_LEVEL=10 MOCK_COMMANDS=0 TRACE_SAMPLES=0 MODERN_GCC=1 
+ INFO [main] (ContikiMoteType.java:406) - Creating core communicator between Java class Lib1 and Contiki library '/workspace/scratch/a02f8d86b589/work/flexible_camera/BTL_6LoWPAN_Gesture/results/flexible_synthetic/1hop_load20/../../../firmware/obj_cooja/mtype873.cooja
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x2c840 ( 1304 == 0x518 bytes)
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x2cd60 ( 38896 == 0x97f0 bytes)
+ INFO [main] (ContikiMoteType.java:502) - mtype873.cooja: offsetting Cooja mote address space: 0x3a46000
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x3a72840 ( 1304 == 0x518 bytes)
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x3a72d60 ( 38896 == 0x97f0 bytes)
+ INFO [main] (CompileContiki.java:140) - > make btl-clean-objects TARGET=cooja CONTIKI=/workspace/scratch/a02f8d86b589/work/integration/runtime/contiki 
+ INFO [main] (CompileContiki.java:140) - > make edge-mock.cooja TARGET=cooja CONTIKI=/workspace/scratch/a02f8d86b589/work/integration/runtime/contiki BG_PPS=20 TEST_TRIALS=30 DATA_SEED=2026 NOISE_LEVEL=10 MOCK_COMMANDS=0 TRACE_SAMPLES=0 MODERN_GCC=1 
+ INFO [main] (ContikiMoteType.java:406) - Creating core communicator between Java class Lib2 and Contiki library '/workspace/scratch/a02f8d86b589/work/flexible_camera/BTL_6LoWPAN_Gesture/results/flexible_synthetic/1hop_load20/../../../firmware/obj_cooja/mtype538.cooja
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x34960 ( 1560 == 0x618 bytes)
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x34f80 ( 41840 == 0xa370 bytes)
+ INFO [main] (ContikiMoteType.java:502) - mtype538.cooja: offsetting Cooja mote address space: 0x3287000
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x32bb960 ( 1560 == 0x618 bytes)
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x32bbf80 ( 41840 == 0xa370 bytes)
+ INFO [main] (CompileContiki.java:140) - > make btl-clean-objects TARGET=cooja CONTIKI=/workspace/scratch/a02f8d86b589/work/integration/runtime/contiki 
+ INFO [main] (CompileContiki.java:140) - > make light-stub.cooja TARGET=cooja CONTIKI=/workspace/scratch/a02f8d86b589/work/integration/runtime/contiki BG_PPS=20 TEST_TRIALS=30 DATA_SEED=2026 NOISE_LEVEL=10 MOCK_COMMANDS=0 TRACE_SAMPLES=0 MODERN_GCC=1 
+ INFO [main] (ContikiMoteType.java:406) - Creating core communicator between Java class Lib3 and Contiki library '/workspace/scratch/a02f8d86b589/work/flexible_camera/BTL_6LoWPAN_Gesture/results/flexible_synthetic/1hop_load20/../../../firmware/obj_cooja/mtype341.cooja
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x34980 ( 1640 == 0x668 bytes)
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x35000 ( 40208 == 0x9d10 bytes)
+ INFO [main] (ContikiMoteType.java:502) - mtype341.cooja: offsetting Cooja mote address space: 0x3248000
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x327c980 ( 1640 == 0x668 bytes)
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x327d000 ( 40208 == 0x9d10 bytes)
+ INFO [main] (CompileContiki.java:140) - > make btl-clean-objects TARGET=cooja CONTIKI=/workspace/scratch/a02f8d86b589/work/integration/runtime/contiki 
+ INFO [main] (CompileContiki.java:140) - > make traffic.cooja TARGET=cooja CONTIKI=/workspace/scratch/a02f8d86b589/work/integration/runtime/contiki BG_PPS=20 TEST_TRIALS=30 DATA_SEED=2026 NOISE_LEVEL=10 MOCK_COMMANDS=0 TRACE_SAMPLES=0 MODERN_GCC=1 
+ INFO [main] (ContikiMoteType.java:406) - Creating core communicator between Java class Lib4 and Contiki library '/workspace/scratch/a02f8d86b589/work/flexible_camera/BTL_6LoWPAN_Gesture/results/flexible_synthetic/1hop_load20/../../../firmware/obj_cooja/mtype952.cooja
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x2c840 ( 1304 == 0x518 bytes)
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x2cd60 ( 38960 == 0x9830 bytes)
+ INFO [main] (ContikiMoteType.java:502) - mtype952.cooja: offsetting Cooja mote address space: 0x3211000
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x323d840 ( 1304 == 0x518 bytes)
+ INFO [main] (ContikiMoteType.java:575) - Parsed section at 0x323dd60 ( 38960 == 0x9830 bytes)
+ INFO [main] (Cooja.java:1790) - Visualized plugin was not started: class org.contikios.cooja.plugins.SimControl
+ INFO [main] (Cooja.java:1790) - Visualized plugin was not started: class org.contikios.cooja.plugins.Visualizer
+ INFO [main] (Cooja.java:1790) - Visualized plugin was not started: class org.contikios.cooja.plugins.LogListener
+ INFO [main] (ScriptRunner.java:429) - Test script deactivated
+ INFO [main] (LogScriptEngine.java:265) - Script timeout in 7200000 ms
+ INFO [main] (ScriptRunner.java:386) - Test script activated
+ INFO [Thread-10] (Simulation.java:252) - Simulation main loop started, system time: 1795878302170
+ INFO [Thread-9] (LogScriptEngine.java:309) - Test script finished
+ INFO [Thread-10] (Simulation.java:311) - Simulation main loop stopped, system time: 1795878305131	Duration: 2961 ms	Simulated time 302293 ms	Ratio 102.09152313407633
+ INFO [AWT-EventQueue-0] (ScriptRunner.java:429) - Test script deactivated

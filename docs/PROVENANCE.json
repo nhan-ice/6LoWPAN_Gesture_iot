@@ -1,0 +1,10 @@
+{
+  "base": "BTL_6LoWPAN_Gesture_TICH_HOP_CONTIKI3.zip",
+  "base_sha256": "f7a678610b4f21a5fa5c28a360044519bfce71b301ea3b5403ae6e3cf3dedcee",
+  "reference_video": "2026-11-28 21-55-44.mkv (reference only; not bundled)",
+  "reference_video_sha256": "053916d81ee932ed5caaeddd5710420152311588d736f2bba5ea01cd2ba385cf",
+  "camera_geometry_and_model": "Adapted from the existing CAMERA V7 project; command mapping changed to the total of any raised fingers.",
+  "mediapipe_model_sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+  "transport": "Camera and Cooja in the same Linux instance; local JSON and in-process serial interface; no Windows-to-VM transport.",
+  "verification": "results/VERIFICATION.md"
+}

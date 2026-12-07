@@ -1,0 +1,4 @@
+NUMBER_MAPPING_PASS,results/numbers_v3/compact_load0_seed101.log,gestures=30,commands=50
+NUMBER_MAPPING_PASS,results/numbers_v3/compact_load20_seed101.log,gestures=30,commands=50
+NUMBER_MAPPING_PASS,results/numbers_v3/multi_load0_seed101.log,gestures=30,commands=50
+NUMBER_MAPPING_PASS,results/numbers_v3/multi_load20_seed101.log,gestures=30,commands=50

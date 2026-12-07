@@ -1,0 +1,1 @@
+METRICS_FIXTURE_PASS: rejection, lost response, duplicate and denominators

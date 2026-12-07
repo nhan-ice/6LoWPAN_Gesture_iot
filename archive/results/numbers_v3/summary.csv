@@ -1,0 +1,5 @@
+file,complete,load_pps,data_seed,noise,mock,trials,commands,recognition_accuracy_pct,confirmed_success_pct,applied_pct,correct_gesture_all_confirmed_pct,group_success_pct,state_errors,RTT_mean_ms,RTT_p95_ms,RTT_max_ms,APPLY_DELAY_mean_ms,APPLY_DELAY_p95_ms,E2E_SUCCESS_mean_ms
+compact_load0_seed101.log,true,0,2026,10,0,30,50,100.000,100.000,100.000,100.000,100.000,0,24.288,24.288,24.288,12.304,12.304,3407.083
+compact_load20_seed101.log,true,20,2026,10,0,30,50,100.000,100.000,100.000,100.000,100.000,0,108.056,386.320,512.264,88.391,374.336,3546.736
+multi_load0_seed101.log,true,0,2026,10,0,30,50,100.000,100.000,100.000,100.000,100.000,0,26.723,48.640,48.640,13.538,24.640,3411.467
+multi_load20_seed101.log,true,20,2026,10,0,30,50,100.000,100.000,100.000,100.000,100.000,0,197.026,1271.056,1630.880,150.495,1265.080,3729.388
