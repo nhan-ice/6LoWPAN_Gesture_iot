@@ -1,0 +1,4 @@
+# Ubuntu 16.04 i386 system packages, NOT pip requirements.
+python-opencv
+python-numpy
+libopenblas-base

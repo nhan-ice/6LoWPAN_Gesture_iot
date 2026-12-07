@@ -1,0 +1,26 @@
+/* Developer regression test; optional Node.js, not needed in the Contiki VM. */
+var fs=require('fs'), vm=require('vm'), path=require('path'), assert=require('assert');
+var source=fs.readFileSync(path.join(__dirname,'../tools/metrics.js'),'utf8');
+var out='',passed=false;
+var ctx={TIMEOUT:function(){},log:{log:function(s){out+=s;},testOK:function(){passed=true;},testFailed:function(){throw Error('metrics rejected fixture');}}};
+vm.createContext(ctx);vm.runInContext(source.slice(0,source.lastIndexOf('while(true){')).replace(/^TIMEOUT[^\n]*\n/m,''),ctx);
+var feed=function(s,t){ctx.consume(s,t);};
+feed('BTL,CFG,0,3,2026,10,0,1000,20',0);
+feed('BTL,BEGIN,0,1',100);feed('BTL,GESTURE,0,1,1',108);
+feed('BTL,SEND,1,3,0,2,0',110);
+feed('BTL,APPLY,3,1,0,2,0,0,50,0,1,50,0,2,0',115);
+feed('BTL,ACK,1,3,0,1,50,0,0',125);feed('BTL,END,0,1,1,1',126);
+feed('BTL,BEGIN,1,3',200);feed('BTL,GESTURE,1,3,3',208);
+feed('BTL,SEND,2,3,1,3,20',210);
+feed('BTL,APPLY,3,2,1,3,20,1,50,0,1,70,0,2,0',215);
+feed('BTL,APPLY,3,2,1,3,20,1,70,0,1,70,0,2,1',216);
+feed('BTL,FAIL,2,3,1',300);feed('BTL,END,1,3,3,0',301);
+feed('BTL,BEGIN,2,1',400);feed('BTL,GESTURE,2,1,0',408);feed('BTL,END,2,1,0,0',409);
+feed('BTL,DONE,3,2',410);ctx.finish();
+assert(passed);assert(out.indexOf('recognition_accuracy_pct,66.667')!==-1);
+assert(out.indexOf('confirmed_success_pct,50.000,applied_pct,100.000')!==-1);
+assert(out.indexOf('correct_gesture_all_confirmed_pct,33.333')!==-1);
+assert(out.indexOf('state_errors,0')!==-1);
+assert(out.indexOf('RTT,15.000,15.000,15.000')!==-1);
+assert(out.indexOf('APPLY_DELAY,5.000,5.000,5.000')!==-1);
+console.log('METRICS_FIXTURE_PASS: rejection, lost response, duplicate and denominators');
