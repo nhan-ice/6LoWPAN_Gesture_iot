@@ -10,53 +10,6 @@ Mạng điều khiển được xây dựng trên Contiki 3.0 và mô phỏng b�
 
 Kiến trúc tích hợp phân tách khối xử lý ảnh và các node điều khiển thiết bị. Kết quả nhận dạng được chuyển đến Edge để kiểm tra độ ổn định của cử chỉ trước khi truyền yêu cầu. Các Light Node thực hiện thao tác và phản hồi trạng thái, tạo thành vòng điều khiển có xác nhận. Cách tổ chức này giảm lượng dữ liệu cần truyền qua mạng và hỗ trợ tương tác không tiếp xúc với thiết bị chiếu sáng.
 
-## Từ viết tắt
-
-| Viết tắt | Ý nghĩa |
-| --- | --- |
-| 6LoWPAN | IPv6 trên mạng cá nhân không dây công suất thấp (IPv6 over Low-Power Wireless Personal Area Networks) |
-| ACK | Bản tin xác nhận (Acknowledgement) |
-| AI | Trí tuệ nhân tạo (Artificial Intelligence) |
-| BGR | Thứ tự các thành phần màu xanh lam–xanh lục–đỏ (Blue–Green–Red) |
-| CoAP | Giao thức ứng dụng cho thiết bị hạn chế tài nguyên (Constrained Application Protocol) |
-| CSMA | Đa truy nhập cảm nhận sóng mang (Carrier Sense Multiple Access) |
-| DAG | Đồ thị có hướng không chu trình (Directed Acyclic Graph) |
-| DAO | Bản tin quảng bá đích trong RPL (Destination Advertisement Object) |
-| DAO-ACK | Bản tin xác nhận quảng bá đích (Destination Advertisement Acknowledgement) |
-| DIO | Bản tin thông tin DODAG (DODAG Information Object) |
-| DIS | Bản tin yêu cầu thông tin DODAG (DODAG Information Solicitation) |
-| DODAG | Đồ thị có hướng không chu trình hướng về một đích (Destination-Oriented Directed Acyclic Graph) |
-| FPS | Số khung hình mỗi giây (Frames per Second) |
-| ID | Định danh thiết bị hoặc đối tượng (Identifier) |
-| IEEE | Viện Kỹ sư Điện và Điện tử (Institute of Electrical and Electronics Engineers) |
-| IETF | Nhóm đặc trách kỹ thuật Internet (Internet Engineering Task Force) |
-| IID | Định danh giao diện trong địa chỉ IPv6 (Interface Identifier) |
-| IoT | Internet vạn vật (Internet of Things) |
-| IPHC | Nén header IP (IP Header Compression) |
-| IPv6 | Giao thức Internet phiên bản 6 (Internet Protocol version 6) |
-| LED | Điốt phát quang (Light-Emitting Diode) |
-| LLN | Mạng công suất thấp và có tổn hao (Low-Power and Lossy Network) |
-| LOWPAN_IPHC | Định dạng nén header IPv6 trong 6LoWPAN (IPv6 Header Compression) |
-| LOWPAN_NHC | Định dạng nén header kế tiếp trong 6LoWPAN (Next Header Compression) |
-| MAC | Điều khiển truy nhập môi trường truyền (Medium Access Control) |
-| MJPG | Định dạng nén chuỗi ảnh JPEG (Motion JPEG) |
-| MQTT | Giao thức truyền thông điệp theo mô hình publish/subscribe (Message Queuing Telemetry Transport) |
-| MQTT-SN | Giao thức MQTT dành cho mạng cảm biến (MQTT for Sensor Networks) |
-| MTU | Đơn vị truyền tối đa của liên kết (Maximum Transmission Unit) |
-| NHC | Nén header kế tiếp (Next Header Compression) |
-| PAN | Mạng cá nhân (Personal Area Network) |
-| PWM | Điều chế độ rộng xung (Pulse-Width Modulation) |
-| RDC | Cơ chế điều tiết chu kỳ hoạt động vô tuyến (Radio Duty Cycling) |
-| RFC | Tài liệu kỹ thuật thuộc chuỗi RFC (Request for Comments) |
-| RGB | Thứ tự các thành phần màu đỏ–xanh lục–xanh lam (Red–Green–Blue) |
-| ROI | Vùng quan tâm trong ảnh (Region of Interest) |
-| RPL | Giao thức định tuyến IPv6 cho mạng công suất thấp và có tổn hao (IPv6 Routing Protocol for Low-Power and Lossy Networks) |
-| RTT | Thời gian khứ hồi (Round-Trip Time) |
-| RX | Số Light Node đã thực thi yêu cầu, theo chỉ tiêu trên Dashboard. |
-| UDP | Giao thức dữ liệu người dùng (User Datagram Protocol) |
-| UDGM | Mô hình môi trường vô tuyến dạng đĩa đơn vị (Unit Disk Graph Medium) |
-| ULA | Địa chỉ cục bộ duy nhất (Unique Local Address) |
-
 ## Chương 1. NHẬN DẠNG SỐ NGÓN TAY TỪ CAMERA
 
 ### 1.1. Bài toán và mục tiêu của đề tài
